@@ -98,6 +98,7 @@ class LayerSumCTC(nn.Module):
             mask_time_prob=mask_time_prob,
             mask_feature_prob=mask_feature_prob,
             apply_spec_augment=(mask_time_prob > 0 or mask_feature_prob > 0),
+            add_adapter=True,
         )
         n_layers = self.wav2vec2_bert.config.num_hidden_layers + 1
         self.layer_logits = nn.Parameter(torch.zeros(n_layers)) if mode == "sum" else None
