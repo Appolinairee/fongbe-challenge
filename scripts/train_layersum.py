@@ -116,19 +116,24 @@ class LayerSumCTC(nn.Module):
             input_features=input_features, attention_mask=attention_mask,
             output_hidden_states=True, return_dict=True)
         hs = out.hidden_states  # tuple de 25 tenseurs [B,T,1024] pre-adapter
+        self._dbg = {}
         if self.mode == "sum":
             w = torch.softmax(self.layer_logits / self.temperature, dim=0)
             stacked = torch.stack(hs, dim=0).float()   # [25,B,T,D] fp32
             h = torch.einsum("l,lbtd->btd", w, stacked)
         else:
             h = hs[-1]
+        self._dbg["h"] = h
         # adapter : conv stride 2, lengths recalculees depuis le mask
         try:
             h_ad = self.wav2vec2_bert.adapter(h, attention_mask=attention_mask)
         except TypeError:
             h_ad = self.wav2vec2_bert.adapter(h)
+        self._dbg["h_ad"] = h_ad
         gru_out, _ = self.gru(h_ad)
+        self._dbg["gru"] = gru_out
         logits = self.head(gru_out)                    # [B,T',V]
+        self._dbg["logits"] = logits
 
         if labels is None:
             return {"logits": logits}
@@ -153,6 +158,28 @@ class LayerSumCTC(nn.Module):
                 log_probs, targets, input_lengths, target_lengths,
                 blank=self.pad_token_id, reduction="mean", zero_infinity=True)
         return {"loss": loss, "logits": logits}
+
+    def nan_report(self):
+        """Identifie le premier tenseur non fini dans le forward."""
+        try:
+            stages = getattr(self, "_dbg", {})
+            bad = [k for k, v in stages.items()
+                   if isinstance(v, torch.Tensor)
+                   and not torch.isfinite(v).all().item()]
+            extra = ""
+            if self.layer_logits is not None:
+                w = torch.softmax(self.layer_logits, dim=0)
+                if not torch.isfinite(w).all().item():
+                    extra = " | λ non finies"
+            if "layer_logits" in str(bad) or extra:
+                pass
+            print(f"🔬 nan_report: étapes non finies = {bad or 'aucune'}{extra}",
+                  flush=True)
+            lw = getattr(self, "layer_logits", None)
+            if lw is not None and not torch.isfinite(lw).all().item():
+                print("🔬 layer_logits:", lw.detach().cpu().tolist(), flush=True)
+        except Exception as e:
+            print("nan_report error:", e, flush=True)
 
     def transcribe_logits(self, logits):
         """Greedy CTC decode : argmax + collapse repeats + retire blank."""
@@ -378,6 +405,7 @@ def main():
     print(f"=== TRAINING {step} → {args.max_steps} steps ===", flush=True)
     model.train()
     micro, running = 0, []
+    consec_bad = 0
     all_failed = lambda: bool(syncers) and all(s.failed for s in syncers)
     any_pending = lambda p: any(s.is_pending(p) for s in syncers)
     total_q = lambda: sum(s._q.qsize() for s in syncers)
@@ -417,11 +445,15 @@ def main():
                                 labels=batch["labels"])
                     loss = out["loss"] / args.grad_accum
                 if not torch.isfinite(out["loss"]):
-                    print(f"⚠️  loss non finie — batch ignoré (step ~{step})",
-                          flush=True)
+                    model.nan_report()
+                    consec_bad += 1
+                    if consec_bad > 300:
+                        raise RuntimeError(
+                            "300 batches non finis consécutifs — arrêt")
                     for o in optimizers:
                         o.zero_grad(set_to_none=True)
                     continue
+                consec_bad = 0
                 scaler.scale(loss).backward()
             except torch.cuda.OutOfMemoryError:
                 print(f"⚠️  OOM — batch ignoré (step ~{step})", flush=True)
@@ -436,7 +468,15 @@ def main():
                 continue
             for o in optimizers:
                 scaler.unscale_(o)
-            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+            grad_norm = torch.nn.utils.clip_grad_norm_(
+                model.parameters(), 1.0)
+            if not torch.isfinite(grad_norm):
+                print(f"⚠️  grad norm non finie ({grad_norm.item()}) — "
+                      f"update sauté (step ~{step})", flush=True)
+                for o in optimizers:
+                    o.zero_grad(set_to_none=True)
+                scaler.update()
+                continue
             for o in optimizers:
                 scaler.step(o)
             scaler.update()
