@@ -118,7 +118,7 @@ class LayerSumCTC(nn.Module):
         hs = out.hidden_states  # tuple de 25 tenseurs [B,T,1024] pre-adapter
         if self.mode == "sum":
             w = torch.softmax(self.layer_logits / self.temperature, dim=0)
-            stacked = torch.stack(hs, dim=0)          # [25,B,T,D]
+            stacked = torch.stack(hs, dim=0).float()   # [25,B,T,D] fp32
             h = torch.einsum("l,lbtd->btd", w, stacked)
         else:
             h = hs[-1]
@@ -141,13 +141,17 @@ class LayerSumCTC(nn.Module):
                     - cfg.adapter_kernel_size) / cfg.adapter_stride + 1
         input_lengths = vlen.long().clamp(min=1)
 
-        log_probs = torch.log_softmax(logits.transpose(0, 1), dim=-1)  # [T',B,V]
-        targets = labels.to(torch.long)
-        target_lengths = (targets != -100).sum(-1)
-        targets = targets[targets != -100]
-        loss = nn.functional.ctc_loss(
-            log_probs, targets, input_lengths, target_lengths,
-            blank=self.pad_token_id, reduction="mean", zero_infinity=True)
+        # loss CTC en fp32 : log_softmax/ctc_loss en fp16 produisent des nan
+        with torch.autocast(device_type="cuda", dtype=torch.float16,
+                            enabled=False):
+            log_probs = torch.log_softmax(
+                logits.float().transpose(0, 1), dim=-1)  # [T',B,V]
+            targets = labels.to(torch.long)
+            target_lengths = (targets != -100).sum(-1)
+            targets = targets[targets != -100]
+            loss = nn.functional.ctc_loss(
+                log_probs, targets, input_lengths, target_lengths,
+                blank=self.pad_token_id, reduction="mean", zero_infinity=True)
         return {"loss": loss, "logits": logits}
 
     def transcribe_logits(self, logits):
@@ -412,6 +416,12 @@ def main():
                                 attention_mask=batch["attention_mask"],
                                 labels=batch["labels"])
                     loss = out["loss"] / args.grad_accum
+                if not torch.isfinite(out["loss"]):
+                    print(f"⚠️  loss non finie — batch ignoré (step ~{step})",
+                          flush=True)
+                    for o in optimizers:
+                        o.zero_grad(set_to_none=True)
+                    continue
                 scaler.scale(loss).backward()
             except torch.cuda.OutOfMemoryError:
                 print(f"⚠️  OOM — batch ignoré (step ~{step})", flush=True)
