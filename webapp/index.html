@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fongbe ASR Studio</title>
+<style>
+  :root {
+    --bg: #0b0e14; --panel: #131722; --panel2: #1a2030; --line: #262e40;
+    --txt: #e8ecf4; --mut: #8b95ad; --acc: #6d8dff; --acc2: #43d9a3;
+    --ok: #43d9a3; --warn: #ffb454; --bad: #ff6b6b; --del: #5a2f35;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(1200px 600px at 80% -10%, #1b2540 0%, var(--bg) 55%);
+    color: var(--txt); margin: 0; min-height: 100vh; padding: 2rem 1rem;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.5rem; }
+  .logo {
+    width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--acc), #8b7bff); color: #fff;
+    box-shadow: 0 8px 20px rgba(109,141,255,.3);
+  }
+  .logo svg { width: 24px; height: 24px; }
+  h1 { font-size: 1.4rem; margin: 0; letter-spacing: -.02em; }
+  .sub { color: var(--mut); font-size: .82rem; margin-top: .15rem; }
+  .card {
+    background: linear-gradient(180deg, var(--panel), #10141d);
+    border: 1px solid var(--line); border-radius: 18px; padding: 1.3rem;
+    margin-bottom: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  .tabs { display: flex; gap: .5rem; margin-bottom: 1rem; }
+  .tab {
+    font: inherit; color: var(--mut); background: var(--panel2);
+    border: 1px solid var(--line); border-radius: 10px; padding: .5rem 1rem; cursor: pointer;
+  }
+  .tab.active { color: #fff; background: linear-gradient(135deg, var(--acc), #7c6cf5); border-color: transparent; }
+  .row { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+  select {
+    font: inherit; color: var(--txt); background: var(--panel2);
+    border: 1px solid var(--line); border-radius: 12px; padding: .55rem .8rem; flex: 1; min-width: 180px;
+  }
+  button {
+    font: inherit; color: var(--txt); background: var(--panel2);
+    border: 1px solid var(--line); border-radius: 12px; padding: .5rem .85rem;
+    display: inline-flex; align-items: center; gap: .45rem; cursor: pointer;
+    transition: transform .08s, border-color .15s, background .15s;
+  }
+  button:hover { border-color: var(--acc); }
+  button:active { transform: scale(.97); }
+  button:disabled { opacity: .45; cursor: default; }
+  button svg { width: 17px; height: 17px; }
+  .btn-primary { background: linear-gradient(135deg, var(--acc), #7c6cf5); color: #fff; border: 0; font-weight: 600; }
+  .btn-primary:hover { box-shadow: 0 6px 16px rgba(109,141,255,.4); }
+  .btn-mic { background: linear-gradient(135deg, #0e9f6e, #34c98a); color: #fff; border: 0; font-weight: 600; }
+  .btn-mic.rec { background: linear-gradient(135deg, var(--danger, #e02424), #ff8a8a); animation: pulse 1.2s infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 7px rgba(255,107,107,.18); } }
+  .btn-ghost svg { color: var(--mut); }
+  .drop {
+    margin-top: .9rem; border: 1.5px dashed var(--line); border-radius: 14px;
+    padding: 1.4rem; text-align: center; color: var(--mut); cursor: pointer; transition: .15s;
+    background: rgba(109,141,255,.03);
+  }
+  .drop.over, .drop:hover { border-color: var(--acc); color: var(--txt); background: rgba(109,141,255,.08); }
+  .drop .big { font-weight: 600; color: var(--txt); display: inline-flex; align-items: center; gap: .4rem; }
+  .drop svg { width: 20px; height: 20px; color: var(--acc); }
+  .drop input { display: none; }
+  audio { width: 100%; margin-top: .9rem; height: 40px; }
+  #out { font-size: 1.12rem; line-height: 1.7; min-height: 3rem; white-space: pre-wrap; }
+  #out .syl { color: var(--ok); font-size: .95rem; margin-top: .7rem; font-family: ui-monospace, monospace; }
+  .meta { color: var(--mut); font-size: .8rem; margin-top: .7rem; display: flex; gap: 1.1rem; flex-wrap: wrap; }
+  .meta b { color: var(--txt); font-weight: 600; }
+  .chip { display: inline-flex; align-items: center; gap: .3rem; background: var(--acc-soft, rgba(109,141,255,.12)); color: var(--acc); border-radius: 8px; padding: .15rem .5rem; font-size: .78rem; }
+  .spin { display: inline-block; width: 14px; height: 14px; border: 2px solid var(--line);
+          border-top-color: var(--acc); border-radius: 50%; animation: rot .8s linear infinite;
+          vertical-align: -2px; margin-right: .4rem; }
+  @keyframes rot { to { transform: rotate(360deg); } }
+  .hidden { display: none !important; }
+  .file-chip { margin-top: .7rem; display: inline-flex; align-items: center; gap: .4rem;
+               background: rgba(109,141,255,.12); color: var(--acc); border-radius: 10px; padding: .35rem .7rem; font-size: .85rem; }
+  .file-chip svg { width: 15px; height: 15px; }
+  .file-chip button { border: 0; background: none; padding: 0; color: var(--acc); }
+  .file-chip button svg { width: 14px; height: 14px; }
+
+  /* ---- comparaison validation ---- */
+  .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .cmp-box { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: .9rem; }
+  .cmp-box .lbl { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--mut); margin-bottom: .5rem; }
+  .tok { border-radius: 5px; padding: 0 .15rem; }
+  .tok.eq { color: var(--txt); }
+  .tok.sub { background: rgba(255,107,107,.18); color: #ffb0b0; }
+  .tok.ins { background: rgba(255,180,84,.15); color: #ffd08a; }
+  .tok.del { background: var(--del); color: #b98a92; text-decoration: line-through; }
+  .wer-badge { font-size: .78rem; padding: .2rem .6rem; border-radius: 99px; font-weight: 600; }
+  .wer-badge.good { background: rgba(67,217,163,.15); color: var(--ok); }
+  .wer-badge.mid { background: rgba(255,180,84,.15); color: var(--warn); }
+  .wer-badge.bad { background: rgba(255,107,107,.15); color: var(--bad); }
+  .val-list { max-height: 300px; overflow-y: auto; border: 1px solid var(--line); border-radius: 12px; }
+  .val-item { padding: .55rem .9rem; cursor: pointer; border-bottom: 1px solid var(--line); font-size: .85rem;
+              display: flex; justify-content: space-between; gap: .8rem; }
+  .val-item:last-child { border-bottom: 0; }
+  .val-item:hover { background: rgba(109,141,255,.07); }
+  .val-item.sel { background: rgba(109,141,255,.14); }
+  .val-item .id { color: var(--mut); font-family: ui-monospace, monospace; font-size: .78rem; }
+  .val-item .pv { color: var(--mut); flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><i data-icon="voice-cricle"></i></div>
+    <div>
+      <h1>Fongbe ASR Studio</h1>
+      <div class="sub">w2v-bert-2.0 fine-tuné · CPU local · transcription tonale</div>
+    </div>
+  </header>
+
+  <div class="card">
+    <div class="tabs">
+      <button class="tab active" data-tab="test">Audio</button>
+      <button class="tab" data-tab="val">Validation (300 voix tenues)</button>
+    </div>
+
+    <!-- ============ ONGLET AUDIO ============ -->
+    <div id="tab-test">
+      <div class="row">
+        <select id="sel"><option value="">— corpus test Zindi (200 premiers) —</option></select>
+        <button id="play" class="btn-ghost" title="Écouter"><i data-icon="play"></i></button>
+      </div>
+      <audio id="player" controls class="hidden"></audio>
+      <div id="filechip" class="hidden file-chip"><i data-icon="document-upload"></i><span id="fname"></span><button id="clear"><i data-icon="stop"></i></button></div>
+
+      <div class="drop" id="drop">
+        <div class="big"><i data-icon="document-upload"></i> Glisse un audio ici ou clique pour choisir</div>
+        <div style="font-size:.8rem;margin-top:.35rem">wav · mp3 · ogg · m4a · flac — ou utilise le micro</div>
+        <input type="file" id="up" accept="audio/*">
+      </div>
+
+      <div class="row" style="margin-top:1rem">
+        <button class="btn-mic" id="mic"><i data-icon="microphone"></i><span id="miclabel">Enregistrer</span></button>
+        <select id="model" title="Moteur de transcription"><option value="v2">v2 w2v-bert</option><option value="daniel">Daniel int8 + KenLM</option></select>
+        <button class="btn-primary" id="go"><i data-icon="flash"></i>Transcrire</button>
+        <button class="btn-ghost" id="copy"><i data-icon="copy"></i>Copier</button>
+        <span id="status"></span>
+      </div>
+
+      <div id="out" style="margin-top:1rem">Choisis un extrait du corpus, dépose un audio ou enregistre-toi.</div>
+      <div class="meta" id="meta"></div>
+    </div>
+
+    <!-- ============ ONGLET VALIDATION ============ -->
+    <div id="tab-val" class="hidden">
+      <div class="row" style="margin-bottom:.8rem">
+        <input id="vsearch" placeholder="filtrer par id…" style="flex:1;min-width:140px;font:inherit;color:var(--txt);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem">
+        <span class="chip" id="vstats">—</span>
+      </div>
+      <div class="val-list" id="vallist"><div style="padding:1rem;color:var(--mut)">chargement…</div></div>
+      <div id="valdetail" style="margin-top:1rem"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const sel = $('sel'), player = $('player'), drop = $('drop'), up = $('up');
+let pendingFile = null, valData = [];
+
+// icônes
+document.querySelectorAll('i[data-icon]').forEach(async el => {
+  const r = await fetch('/icons/' + el.dataset.icon + '.svg');
+  el.innerHTML = await r.text();
+  const svg = el.querySelector('svg');
+  if (svg) { svg.setAttribute('width','100%'); svg.setAttribute('height','100%'); }
+});
+
+// ---- onglets ----
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  t.classList.add('active');
+  $('tab-test').classList.toggle('hidden', t.dataset.tab !== 'test');
+  $('tab-val').classList.toggle('hidden', t.dataset.tab !== 'val');
+  if (t.dataset.tab === 'val' && !valData.length) loadVal();
+});
+
+// ================= AUDIO =================
+fetch('/api/testfiles').then(r => r.json()).then(rows => {
+  sel.innerHTML += rows.map(r => `<option value="${r.file}">${r.id}</option>`).join('');
+});
+sel.onchange = () => {
+  if (!sel.value) return;
+  player.src = '/api/audio/' + sel.value;
+  player.classList.remove('hidden');
+  setPending(null);
+};
+$('play').onclick = () => player.play();
+$('clear').onclick = () => { pendingFile = null; $('filechip').classList.add('hidden'); sel.value=''; };
+
+drop.onclick = () => up.click();
+drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); };
+drop.ondragleave = () => drop.classList.remove('over');
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over');
+  if (e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]); };
+up.onchange = () => up.files[0] && setFile(up.files[0]);
+
+function setPending(f) {
+  pendingFile = f;
+  if (f) { $('fname').textContent = f.name || 'audio'; $('filechip').classList.remove('hidden'); }
+  else $('filechip').classList.add('hidden');
+}
+function setFile(f) {
+  setPending(f);
+  player.src = URL.createObjectURL(f);
+  player.classList.remove('hidden');
+  sel.value = '';
+}
+
+let rec = null, chunks = [], stream = null;
+$('mic').onclick = async () => {
+  if (rec && rec.state === 'recording') { rec.stop(); return; }
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({audio: {sampleRate: 16000, channelCount: 1}});
+  } catch(e) { $('status').textContent = ' micro refusé: ' + e.message; return; }
+  const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? 'audio/webm;codecs=opus' : '';
+  rec = new MediaRecorder(stream, mime ? {mimeType: mime} : undefined);
+  chunks = [];
+  rec.ondataavailable = e => chunks.push(e.data);
+  rec.onstop = async () => {
+    stream.getTracks().forEach(t => t.stop());
+    const blob = new Blob(chunks, {type: rec.mimeType});
+    const ab = await blob.arrayBuffer();
+    const audioBuf = await new AudioContext().decodeAudioData(ab);
+    const wavBlob = await audioBufferToWav(audioBuf, 16000);
+    setFile(new File([wavBlob], 'recording.wav', {type: 'audio/wav'}));
+    $('mic').classList.remove('rec');
+    $('miclabel').textContent = 'Enregistrer';
+    $('status').textContent = '';
+  };
+  rec.start();
+  $('mic').classList.add('rec');
+  $('miclabel').textContent = 'Stop';
+  $('status').textContent = ' enregistrement…';
+};
+
+function audioBufferToWav(buf, targetSr) {
+  const n = Math.ceil(buf.duration * targetSr);
+  const off = new OfflineAudioContext(1, n, targetSr);
+  const src = off.createBufferSource();
+  src.buffer = buf; src.connect(off.destination); src.start();
+  return off.startRendering().then(rendered => {
+    const pcm = rendered.getChannelData(0);
+    const bytes = new ArrayBuffer(44 + pcm.length * 2);
+    const v = new DataView(bytes);
+    const ws = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+    ws(0,'RIFF'); v.setUint32(4, 36 + pcm.length*2, true); ws(8,'WAVE'); ws(12,'fmt ');
+    v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,1,true);
+    v.setUint32(24,targetSr,true); v.setUint32(28,targetSr*2,true);
+    v.setUint16(32,2,true); v.setUint16(34,16,true);
+    ws(36,'data'); v.setUint32(40, pcm.length*2, true);
+    for (let i = 0; i < pcm.length; i++) {
+      const s = Math.max(-1, Math.min(1, pcm[i]));
+      v.setInt16(44 + i*2, s < 0 ? s*0x8000 : s*0x7FFF, true);
+    }
+    return new Blob([bytes], {type:'audio/wav'});
+  });
+}
+
+$('go').onclick = async () => {
+  const fd = new FormData();
+  fd.append('model', $('model').value);
+  if (pendingFile) fd.append('file', pendingFile, pendingFile.name || 'audio.wav');
+  else if (sel.value) fd.append('name', sel.value);
+  else { $('status').textContent = ' choisis un audio'; return; }
+  $('status').innerHTML = '<span class="spin"></span>transcription…';
+  $('go').disabled = true;
+  try {
+    const r = await fetch('/api/transcribe', {method:'POST', body: fd});
+    const j = await r.json();
+    if (j.error) $('out').textContent = j.error;
+    else {
+      $('out').innerHTML = '';
+      const t = document.createElement('div'); t.textContent = j.transcription; $('out').appendChild(t);
+      if (j.syllabified && j.syllabified !== j.transcription) {
+        const s = document.createElement('div'); s.className='syl';
+        s.innerHTML = '<span class="chip"><i data-icon="activity" style="width:12px;height:12px"></i></span> ' + j.syllabified;
+        $('out').appendChild(s);
+        s.querySelector('i').innerHTML = await (await fetch('/icons/activity.svg')).text();
+      }
+      $('meta').innerHTML = `<span><b>${j.name}</b></span><span>${j.model || ''}</span><span>${j.duration}s audio</span><span>${j.infer_time}s inférence</span><span>RTF <b>${j.rtf}</b></span>`;
+      window._lastSyl = j.syllabified || j.transcription;
+    }
+  } catch(e) { $('out').textContent = 'erreur: ' + e; }
+  $('status').textContent = '';
+  $('go').disabled = false;
+};
+$('copy').onclick = () => navigator.clipboard.writeText(window._lastSyl || '');
+
+// ================= VALIDATION =================
+async function loadVal() {
+  const r = await fetch('/api/val');
+  valData = await r.json();
+  renderValList();
+}
+function renderValList() {
+  const q = ($('vsearch').value || '').toLowerCase();
+  const items = valData.filter(v => !q || v.id.toLowerCase().includes(q));
+  $('vallist').innerHTML = items.slice(0, 300).map(v =>
+    `<div class="val-item" data-i="${valData.indexOf(v)}"><span class="id">${v.id}</span><span class="pv">${(v.hyp||'').slice(0, 90)}</span></div>`).join('')
+    || '<div style="padding:1rem;color:var(--mut)">aucun résultat</div>';
+  $('vallist').querySelectorAll('.val-item').forEach(el => el.onclick = () => showVal(+el.dataset.i));
+  const mean = valData.length ? (valData.reduce((s,v)=>s+v.wer,0)/valData.length*100).toFixed(1) : '—';
+  $('vstats').textContent = `${valData.length} items · TSER moyen ~${mean}%`;
+}
+$('vsearch').oninput = renderValList;
+
+function renderOps(ops) {
+  return ops.map(o => `<span class="tok ${o[1]}">${o[0]}</span>`).join(' ');
+}
+function showVal(idx) {
+  const v = valData[idx];
+  document.querySelectorAll('.val-item').forEach(el => el.classList.toggle('sel', +el.dataset.i === idx));
+  const wer = v.wer;
+  const cls = wer < .15 ? 'good' : wer < .3 ? 'mid' : 'bad';
+  $('valdetail').innerHTML = `
+    <div class="row" style="margin-bottom:.8rem"><span class="chip">${v.id}</span>
+      <span class="wer-badge ${cls}">TSER ~${(wer*100).toFixed(1)}%</span>
+      <span style="color:var(--mut);font-size:.78rem">unités officielles score.py (base|ton)</span></div>
+    <div class="cmp-grid">
+      <div class="cmp-box"><div class="lbl">Référence</div><div style="line-height:1.9">${renderOps(v.ra)}</div></div>
+      <div class="cmp-box"><div class="lbl">Prédiction modèle</div><div style="line-height:1.9">${renderOps(v.rb)}</div></div>
+    </div>
+    <div class="meta" style="margin-top:.8rem"><span>réf: ${v.ref}</span></div>`;
+}
+</script>
+</body>
+</html>

@@ -79,6 +79,10 @@ def parse_args():
                    help="Poids d'échantillonnage des lignes uncertain (défaut 1.0)")
     p.add_argument("--mask-time-prob", type=float, default=0.0)
     p.add_argument("--mask-feature-prob", type=float, default=0.0)
+    p.add_argument("--eval-every", type=int, default=0,
+                   help="Toutes les N steps : eval greedy sur la val + score officiel")
+    p.add_argument("--eval-n", type=int, default=150,
+                   help="Nombre d'énoncés val utilisés par eval intermédiaire")
     return p.parse_args()
 
 
@@ -577,6 +581,47 @@ def main():
                 torch.cuda.empty_cache()
             print(f"↻ reprise depuis {ckpt.name} (step {step})", flush=True)
 
+    # ---------- Transcription greedy (partagée eval finale + eval intermédiaire) ----------
+    @torch.no_grad()
+    def transcribe(df, batch_size=8):
+        was_training = model.training
+        model.eval()
+        data = SpeechSet(df, with_labels=False)
+        batches = length_batches(df.duration.values, batch_size, False)
+        out = [""] * len(df)
+        for idx in batches:
+            batch = collate([data[i] for i in idx])
+            with torch.autocast(device_type="cuda", dtype=torch.float16,
+                                enabled=device == "cuda"):
+                logits = model(input_features=batch["input_features"].to(device),
+                               attention_mask=batch["attention_mask"].to(device)).logits
+            for i, text in zip(idx,
+                               processor.batch_decode(logits.argmax(-1).cpu(),
+                                                      skip_special_tokens=True)):
+                out[i] = text
+        if was_training:
+            model.train()
+        return out
+
+    if args.eval_every:
+        try:
+            sys.path.insert(0, str(data_dir))
+            import score as _score  # noqa: E402  (score.py de l'organisateur)
+        except Exception as e:
+            print(f"⚠️  score.py non importable ({e}) — eval intermédiaire désactivée", flush=True)
+            args.eval_every = 0
+        else:
+            ev_df = valid_df.head(args.eval_n).copy()
+            ev_ref = ev_df["transcription"].tolist()
+
+            def quick_eval(step_n):
+                hyps = transcribe(ev_df)
+                m = _score.measure(list(zip(ev_ref, hyps)))
+                print(f"📊 eval step {step_n} ({len(ev_df)} utts) : "
+                      f"score {m['score']:.4f}  TSER {m['TSER']:.4f}  "
+                      f"TER {m['TER_conditional']:.4f}", flush=True)
+                return m
+
     # ---------- Boucle d'entraînement ----------
     print(f"=== TRAINING {step} → {args.max_steps} steps "
           f"(checkpoint /{args.checkpoint_every}, "
@@ -634,6 +679,12 @@ def main():
                       f"GPU {gpu:4.1f} Go  {elapsed/60:5.1f} min  ETA {eta_min:5.1f} min",
                       flush=True)
                 running = []
+            if args.eval_every and step % args.eval_every == 0 and step < args.max_steps:
+                try:
+                    quick_eval(step)
+                except Exception as e:
+                    print(f"⚠️  eval intermédiaire échouée ({e})", flush=True)
+                    model.train()
             if step % args.checkpoint_every == 0:
                 try:
                     save_checkpoint(local_ckpt / f"step_{step}.pt", step, model, optimizer,
@@ -664,24 +715,6 @@ def main():
 
     # ---------- Évaluation ----------
     print(f"=== EVALUATION sur {len(valid_df)} utterances tenues ===", flush=True)
-
-    @torch.no_grad()
-    def transcribe(df, batch_size=8):
-        model.eval()
-        data = SpeechSet(df, with_labels=False)
-        batches = length_batches(df.duration.values, batch_size, False)
-        out = [""] * len(df)
-        for idx in batches:
-            batch = collate([data[i] for i in idx])
-            with torch.autocast(device_type="cuda", dtype=torch.float16,
-                                enabled=device == "cuda"):
-                logits = model(input_features=batch["input_features"].to(device),
-                               attention_mask=batch["attention_mask"].to(device)).logits
-            for i, text in zip(idx,
-                               processor.batch_decode(logits.argmax(-1).cpu(),
-                                                      skip_special_tokens=True)):
-                out[i] = text
-        return out
 
     valid_df = valid_df.copy()
     valid_df["prediction"] = transcribe(valid_df)

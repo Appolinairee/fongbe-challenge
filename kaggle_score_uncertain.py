@@ -104,6 +104,9 @@ for _, r in todo.iterrows():
         print('skip', r['id'], e, flush=True)
 infos.sort()
 print(f'{len(infos)} wav trouves', flush=True)
+n_missing = len(todo) - len(infos)
+if n_missing:
+    print(f'⚠️ {n_missing} wav introuvables (ids dans le CSV mais pas sur disque)', flush=True)
 
 new = not OUT_CSV.exists()
 fout = open(OUT_CSV, 'a', encoding='utf-8', newline='')
@@ -113,17 +116,20 @@ if new:
     fout.flush()
 
 t0 = time.time(); n = 0; i = 0
+confs = []
+total_audio_h = sum(d for d, _, _ in infos)
+done_audio_h = 0.0
 while i < len(infos):
     batch, total = [], 0.0
     while i < len(infos) and len(batch) < BATCH and total < 60.0:
         d, p, rid = infos[i]; i += 1
         if d <= 0:
             continue
-        batch.append((p, rid)); total += d
+        batch.append((p, rid, d)); total += d
     if not batch:
         continue
     waves = []
-    for p, _ in batch:
+    for p, _, _ in batch:
         x, sr = sf.read(p, dtype='float32')
         if x.ndim > 1:
             x = x.mean(axis=1)
@@ -139,11 +145,27 @@ while i < len(infos):
         conf = lp.max(-1).values.mean(-1).cpu().numpy()
         ids = logits.argmax(-1).cpu()
     hyps = processor.batch_decode(ids, skip_special_tokens=True)
-    for (_, rid), h, c in zip(batch, hyps, conf):
+    for (_, rid, _d), h, c in zip(batch, hyps, conf):
         w.writerow([rid, h, f'{c:.4f}']); n += 1
+        confs.append(float(c)); done_audio_h += _d
     fout.flush()
     el = time.time() - t0
-    print(f'{n} ok · {el/60:.1f} min · {n/max(el,1)*3600:.0f} utt/h', flush=True)
+    rate = n / max(el, 1) * 3600
+    frac = done_audio_h / max(total_audio_h, 1e-9)
+    eta_h = (total_audio_h - done_audio_h) / max(done_audio_h / max(el, 1), 1e-9) / 3600
+    extra = ''
+    if len(confs) >= 200 and n % 1000 < BATCH:
+        q = np.percentile(confs, [10, 50, 90])
+        extra = (f"  conf μ={np.mean(confs):.3f} "
+                 f"p10/50/90={q[0]:.3f}/{q[1]:.3f}/{q[2]:.3f}")
+    print(f'{n} ok · {frac*100:4.1f}% audio ({done_audio_h/3600:.1f}/{total_audio_h/3600:.1f} h) · '
+          f'{el/60:.1f} min · {rate:.0f} utt/h · ETA {eta_h:.1f} h{extra}', flush=True)
 
 fout.close()
+if confs:
+    q = np.percentile(confs, [5, 25, 50, 75, 95])
+    print(f'RESUME: {n} énoncés, {done_audio_h/3600:.1f} h audio · '
+          f'conf μ={np.mean(confs):.3f} '
+          f'p5/25/50/75/95={q[0]:.3f}/{q[1]:.3f}/{q[2]:.3f}/{q[3]:.3f}/{q[4]:.3f}',
+          flush=True)
 print('TERMINE', flush=True)

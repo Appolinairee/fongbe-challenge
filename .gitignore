@@ -9,3 +9,21 @@ __pycache__/
 .DS_Store
 ckpt_hf/
 .venv/
+
+# Artefacts lourds / données — ne jamais committer (regle AGENTS.md)
+data/f0/
+data/hs/
+data/probe/
+data/audio_dl/
+data/test_audio/
+asr_system/
+*.pt
+*.safetensors
+*.npy
+*.npz
+lm/*.bin
+lm/*_logits/
+lm/kaggle_out/
+lm/soup_logits/
+out_test*.csv
+submission*.csv

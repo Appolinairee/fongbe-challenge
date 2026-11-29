@@ -10,10 +10,11 @@ import time
 from pathlib import Path
 
 import numpy as np
-from pyctcdecode import build_ctcdecoder
 
 ROOT = Path(__file__).resolve().parent.parent
 LM = ROOT / 'lm'
+sys.path.insert(0, str(ROOT / 'scripts'))
+from tone_lm import build_decoder  # noqa: E402
 
 
 def main():
@@ -24,14 +25,23 @@ def main():
     ap.add_argument('--beta', type=float, default=1.5)
     ap.add_argument('--beam-width', type=int, default=100)
     ap.add_argument('--shard', default='0/1', help='i/n : traite le shard i parmi n')
+    ap.add_argument('--lm-bin', default=None, help='chemin alternatif du binaire KenLM syllabique')
+    ap.add_argument('--tone-lm', default=None, help='binaire KenLM tonal (optionnel)')
+    ap.add_argument('--gamma', type=float, default=1.0, help='poids du LM tonal')
+    ap.add_argument('--tone-unk', type=float, default=-8.0, help='log10 de la pénalité OOV tonale')
+    ap.add_argument('--oov-penalty', type=float, default=None,
+                    help='pénalité additionnelle (unités de score) sur les mots hors vocabulaire')
     args = ap.parse_args()
 
     logits_dir = Path(args.logits_dir)
     labels = json.load(open(LM / 'labels.json', encoding='utf-8'))
     unigrams = set((LM / 'unigrams.txt').read_text(encoding='utf-8').split())
 
-    dec = build_ctcdecoder(labels, kenlm_model_path=str(LM / 'lm.bin'),
-                           unigrams=unigrams, alpha=args.alpha, beta=args.beta)
+    dec = build_decoder(labels, args.lm_bin or str(LM / 'lm.bin'), unigrams,
+                        alpha=args.alpha, beta=args.beta,
+                        tone_lm_bin=args.tone_lm, gamma=args.gamma,
+                        tone_unk_log10=args.tone_unk,
+                        oov_penalty=args.oov_penalty)
     files = sorted(logits_dir.glob('*.npy'))
     si, sn = (int(x) for x in args.shard.split('/'))
     files = [f for i, f in enumerate(files) if i % sn == si]
