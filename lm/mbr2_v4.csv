@@ -1,0 +1,301 @@
+file,beam1,mbr,n_cands
+rel_000386,un mɔ axi jijɛ ɖaxó ɖokpó bɔ gbɛtɔ́ lɛ́ɛ sukpɔ́ ɖé mɛ tawun kpó nǔsísa yětɔn lɛ́ɛ kpán,un mɔ axi jijɛ ɖaxó ɖokpó bɔ gbɛtɔ́ lɛ́ɛ sukpɔ́ ɖé mɛ tawun kpó nǔsísa yětɔn lɛ́ɛ kpán,2
+rel_000419,vǐ lɛ́ɛ nɔ yí nǔɖuɖu hwelɛ́kɔ tɔn jlɔ́ gan ɛnɛ mɛ,vǐ lɛ́ɛ nɔ yí nǔɖuɖu hwelɛ́kɔ tɔn jlɔ́ gan ɛnɛ mɛ,3
+rel_000520,mi vlamɛ mɔ̌ é nɔ́ nyɔ́ bɔ è nǎ mlɔ́ ayǐ ɖo amǎgatín ɔ́ sá,mi vlamɛ ɔ́ é nɔ́ nyɔ́ bɔ è nǎ mlɔ́ ayǐ ɖo amǎgatín ɔ́ sá,39
+rel_000552,agbɛ́gi lɛ́ɛ nɔ zán zunmɛtín mǐtɔn lɛ́ɛ bó nɔ bló azinkpo tɛnmɛ tɛnmɛ ná,agbɛ́gi lɛ́ɛ nɔ zán zunmɛtín mǐtɔn lɛ́ɛ bó nɔ bló azinkpo tɛnmɛ tɛnmɛ ná,3
+rel_001231,maman hwevínɔ mi sa hweví nu mì mi se a ɛɛn na sɔ́ yi nú asi ce,maman hwevínɔ mi sa hweví nu mì mi se a ɛɛn na sɔ́ yi nú asi ce,2
+rel_001254,nyɔ̌nu e ɖo nǔsúnnú yětɔn klɔ́ wɛ é ná yi da ɖo sin ɖaxó mɛ,nyɔ̌nu e ɖo nǔsúnnú yětɔn klɔ́ wɛ é ná yi da sin ɖaxó mɛ,18
+rel_001316,mariam jló ná yí mɔjɛmɛ ɖɔ mí hɛn ɔ́ mí ná sá lǐmu ɖó vǐ émítɔn sín agbaza wú a jí,mariam jló ná yí mɔjɛmɛ ɖɔ mí hɛn ɔ́ mí ná sá lǐmu ɖó vǐ émítɔn sín agbaza wú a jí,5
+rel_001708,samedi zǎnzǎn lɛ́ɛ bǐ ɔ́ ali nɔ vo é wɛ zɔ́n bɔ mǐ ná yá wǔ bó ná wá agɔ ɔ́ sín tɛnmɛ,samedi zǎnzǎn lɛ́ɛ bǐ ɔ́ ali nɔ vo é wɛ zɔ́n bɔ mǐ ná yá wǔ bó ná wá agɔ ɔ́ sín tɛnmɛ,13
+rel_001781,tɔn tɔn mi fɔ́n ganjí a un gbɔn fí bó ná dó gbe nú mi kpowun wɛ,tɔn tɔn mi fɔ́n ganjí a un gbɔn fí bó ná dó gbe nú mi kpowun wɛ,16
+rel_002035,a hɛn ɔ́ a nǎ sɛ́ caki wǒ e un sɔ́ sɛ́dó we ɔ́ sɛ́dó mì a,a hɛn ɔ́ a nǎ sɛ́ caki wǒ e un sɔ́ sɛ́dó we ɔ́ sɛ́dó mì a,3
+rel_002132,a hɛn ɔ́ a nǎ tínmɛ hudó ɖě mɛ a ɖe ɔ́ nú mì bɔ nǎ se ganjí a é sixú nyí ɖɔ un hɛn ɔ́ nǎ gɔ́ alɔ nú mì,a hɛn ɔ́ a nǎ tínmɛ hudó ɖě mɛ a ɖe ɔ́ nú mì bɔ nǎ se ganjí a é sixú nyí ɖɔ un hɛn ɔ́ nǎ gɔ́ alɔ nú mi,15
+rel_002166,a jɛ ouidah ɔ́ yě tá kpekán ɖaxó ɖé ɖó alikpléhɔ̌nkántɛn bɔ é nɔ́ flín nǔ é jɔ ɖo to énɛ mɛ ɖayǐ é,a jɛ ouidah ɔ́ yě tá kpekán ɖaxó ɖé ɖó alikpléhɔ̌nkántɛn bɔ é nɔ́ flín nǔ é jɔ ɖo to énɛ mɛ ɖayǐ é,42
+rel_002465,a ka kanbyɔ́ dotóo ɔ́ cóbó jɛ amasin ée è ɖa kpódó kléma kpó ɔ́ nu jí a,a ka kanbyɔ́ dotóo ɔ́ cóbó jɛ amasin ée è ɖa kpódó kléma kpó ɔ́ nu jí a,10
+rel_002612,a nǎ sa kɛ́n ée è nɔ ylɔ́ mɛ ná ɔ́ caki kanɖé gban nukún we nu dó xɔ́ntɔn ce sín portable ce jí nú mì bɔ un ná dó kúdó azɔ̌ ni,a nǎ sa kɛ́n ée è nɔ ylɔ́ mɛ ná ɔ́ caki kanɖé gban nukún we nu dó xɔ́ntɔn ce sín portable ce jí nú mì un ná dó kúdó azɔ̌ ni,35
+rel_003137,abɔ̌ ce nɔ vɛ́ mì hwenu ɖě un nɔ sɔ́ alɔ ce yi jǐ,abɔ̌ ce nɔ vɛ́ mì hwenu ɖě un nɔ sɔ́ alɔ ce yi jǐ,33
+rel_003256,afó ɖo biba ná tunwun wɛ ní é sixú sɔ́ nǔɖuɖu bo dó nu quinine ná a jí,afó ɖo biba ná tunwun wɛ ní é sixú sɔ́ nǔɖuɖu bo dó nu quinine ná a jí,8
+rel_003467,agbǎn é mɛ è nɔ ɖu nǔ ɖe lɛ́ɛ é ɖíe é ɖíe ɖo nukɔn ce e,agbǎn é mɛ è nɔ ɖu nǔ ɖe lɛ́ɛ é ɖíe é ɖíe ɖo nukɔn ce e,39
+rel_003717,ajaka kúkú e un mɔ ɖo xɔ ce mɛ bo zě nyi gbě ɖo sɔ e wáyi ɔ́ jǐ wǎnvú bɔ kokló lɛ́ɛ ɖo bǐ,ajaka kúkú e un mɔ ɖo xɔ ce mɛ bo zě nyi gbě ɖo sɔ e wáyi ɔ́ jǐ wǎnvú bɔ kokló lɛ́ɛ ɖo bǐ,41
+rel_003772,ajoví ɔ́ é ɖo wǔvɛ́ sé ɖo ta wɛ sín azǎn atɔn ɖíe din,ajoví ɔ́ é ɖo wǔvɛ́ sé ɖo ta wɛ sín azǎn atɔn ɖíe din,9
+rel_004099,akwɛ́ sísɛ́dó mɛ caki ayizɛ́n ɖé nyí bǐbló bɔ un ka ná gbe tɔn ǎ,akwɛ́ sísɛ́dó mɛ caki ayizɛ́n ɖé nyí bǐbló bɔ un ka ná gbe tɔn a,6
+rel_004448,ali lɛ́ɛ jí gɔ́ tawun éhɔ́nmɛ zǎnzǎn a,ali lɛ́ɛ jí gɔ́ tawun éhɔ́nmɛ zǎnzǎn,13
+rel_005142,amasinkwínsatɔ́ ɔ́ é nɔ́ sú cɔ́fu tɔn ɖo gan tántɔn gbadanu tɔn mɛ,amasinkwínsatɔ́ ɔ́ é nɔ́ sú cɔ́fu tɔn ɖo gan tántɔn gbadanu tɔn mɛ,1
+rel_005405,mɔ ɖo to mǐtɔn mɛ ɔ́ yě ká ɖo azɔ̌ wa tawun wɛ mɛ yě lɛ́ gbá dotoxwé yɔyɔ̌ ɖokpó nú toví tosi lɛ́ɛ bɔ doto e ná wa azɔ̌ ɖé mɛ lɛ́ɛ ko bɛ́ azɔ̌,mɔ ɖo to mǐtɔn mɛ ɔ́ yě ká ɖo azɔ̌ wa tawun wɛ mɛ yě lɛ́ gbá dotoxwé yɔyɔ̌ ɖokpó nú toví tosi lɛ́ɛ bɔ doto e ná wa azɔ̌ ɖé mɛ lɛ́ɛ kó bɛ́ azɔ̌,24
+rel_005493,anɔ̌ ce lɛ́ɛ nɔ vɛ́ nú mì tawun nú vǐ yɛ̌yɛ́ví ɔ́ ná nǔ e é ká nyí nǔ ɖo ganjí a,anɔ̌ ce lɛ́ɛ nɔ vɛ́ nú mì tawun nú vǐ yɛ̌yɛ́ví ɔ́ ná nǔ e é ka nyí nǔ ɖo ganjí a,80
+rel_005575,asiba un ko xa mǎga towe nú we jǒ kwɛ́ dó bónú má ná we cɛ́nji,asiba un ko xa mǎga towe nú we jǒ kwɛ́ dó bónú má ná we cɛ́nji e,31
+rel_005579,asíbáví ɔ́ mɛ e gɔ́n é ɖe ɔ́ nɛ́ bɛ́ avɔ ɖó ta ni bɔ é ná yí sa nɛ́ é ka ná sa ganjí cóbó wá xwé,asíbáví ɔ́ mɛ e gɔ́n é ɖe ɔ́ nɛ́ bɛ́ avɔ ɖó ta ni bɔ é nɔ sa nɛ́ é ka ná sa ganjí cóbó wá xwé,40
+rel_005988,asyá élɔ ɔ́ é nyɔ́ ɖɛkpɛ ganjí bó ɖo jǐ é ɖó sinmɛ wunmɛ atɔn amamú koklójónɔ vɔvɔ cé cé,asyá élɔ ɔ́ é nyɔ́ ɖɛkpɛ ganjí bó ɖo jǐ é ɖó sinmɛ wunmɛ atɔn amamú koklójónɔ vɔvɔ cé cé,15
+rel_006018,asyá élɔ ɔ́ é nyɔ́ kpɔ́n tawun bó sa acɔ́ ɖésú titewungbe,asyá élɔ ɔ́ é nyɔ́ kpɔ́n tawun bó sa acɔ́ ɖésú titewungbe,8
+rel_006116,asyá ɔ́ nyɔ́ kpɔ́n wěwé tɔn nyɔ́ mɛ̌ sín asyá ká wɛ to ɖětɛ́ mɛ tɔn wɛ,asyá ɔ́ nyɔ́ kpɔ́n wěwé tɔn nyɔ́ mɛ̌ sín asyá ká wɛ to ɖětɛ́ mɛ tɔn wɛ,15
+rel_006141,asyá ɖagbe ɖagbe asyá ɔ́ nyɔ́ kpɔ́n to ɔ ɖésú ná ɖó kwɛ́ hǔn bɔ togán ɔ́ ɖésú ná nyɔ́,asyá ɖagbe ɖagbe asyá ɔ́ nyɔ́ kpɔ́n to ɔ ɖésú ná ɖó kwɛ́ hǔn bɔ togán ɔ́ ɖésú ná nyɔ́,4
+rel_006149,asyá ɖagbe ɖagbe fofó asyá tɛ́ ɖíe to ɖětɛ́ mɛ tɔn wɛ to ɔ́ ɖó kwɛ́ a,asyá ɖagbe ɖagbe fofó asyá tɛ́ ɖíe to ɖětɛ́ mɛ tɔn wɛ to ɔ́ ɖó kwɛ́ a,5
+rel_006154,asyá ɖagbe ɖagbe fofó wa kpɔ́n asyá élɔ to ɖětɛ́ mɛ sín asyá ká wɛ togán ɔ́ a tunwun nyǐkɔ́ tɔn a ɔ́ yě ká ɖó kwɛ́ ɖo to yětɔn mɛ a,asyá ɖagbe ɖagbe fofó wa kpɔ́n asyá élɔ to ɖětɛ́ mɛ sín asyá ká wɛ togán ɔ́ a tunwun nyǐkɔ́ tɔn a yě ká ɖó kwɛ́ ɖo to yětɔn mɛ a,71
+rel_006156,asyá ɖagbe ɖagbe fofó wa kpɔ́n asyá élɔ to ɖětɛ́ mɛ sín asyá wɛ togán ɔ́ é ɖó kwɛ́ a togán ɔ́ nɛ̌ é ká nɔ́ nyí,asyá ɖagbe ɖagbe fofó wa kpɔ́n asyá élɔ to ɖětɛ́ mɛ sín asyá wɛ togán ɔ́ é ɖó kwɛ́ a togán ɔ́ nɛ̌ é ká nɔ́ nyí,34
+rel_006404,asú kpó asi kpó lɛ́ɛ nɛ́ jǎwe nɛ́ é cí ɖi nyɔ̌nu ɔ́ sín mɔ̌to ɖíe bɔ è ko sɔ́ nǔ ná bó wlí bo ná ganjí bɔ é ɖo toxo ɔ́ mɛ bó ɖo yiyi wɛ,asú kpó asi kpó lɛ́ɛ nɛ́ jǎwe nɛ́ é cí ɖi nyɔ̌nu ɔ́ sín mɔ̌to ɖíe bɔ è ko sɔ́ nǔ ná bó wlí bo ná ganjí bɔ é ɖo toxo ɔ́ mɛ bó ɖo yiyi wɛ,10
+rel_006696,atínkɛnsatɛn ɖɔ amasin e è nɔ ylɔ́ ɖɔ fer ɔ́ é nyí nǔ ɖo tají bɔ xoxónɔ ɖó ná nɔ nu,atínkɛnsatɛn ɖɔ amasin e è nɔ ylɔ́ ɖɔ fer ɔ́ é nyí nǔ ɖo tají bɔ xoxónɔ ɖó ná nɔ nu,37
+rel_006700,atínkɛnsatɔ́ ɔ́ é nɔ́ sú atínkɛnhɔn tɔn ɖo gan tántɔn gbadanu tɔn mɛ,atínkɛnsatɔ́ ɔ́ é nɔ́ sú atínkɛnhɔn tɔn ɖo gan tántɔn gbadanu tɔn mɛ,4
+rel_006825,atínsínsɛ́n tɛnmɛ tɛnmɛ lɛ́ɛ ɖíe ɖo fí e bɔ yě nyɔ́ kpɔ́n tawun,atínsínsɛ́n tɛnmɛ tɛnmɛ lɛ́ɛ ɖíe ɖo fí e bɔ yě nyɔ́ kpɔ́n tawun,5
+rel_007045,azɔ̌ ɖagbe ɖagbe lɛ́ɛ ɔ́ gɔ́ fí ɖě nyɔ̌nu lɛ́ɛ nɔ xwe ɔ́ wɛ yě nyɔ́ kpɔ́n tawun,azɛ ɖagbe ɖagbe lɛ́ɛ ɔ́ gɔ́ fí ɖě nyɔ̌nu lɛ́ɛ nɔ xwe ɔ́ wɛ yě nyɔ́ kpɔ́n tawun,25
+rel_007078,avɔtɔtɔ́ ɔ́ é jlɛ́ avɔ ɖaxó ɖé kpódó gǎnjɛwú kpó,avɔtɔtɔ́ ɔ́ é jlɛ́ avɔ ɖaxó ɖé kpódó gǎnjɛwú kpó,1
+rel_007084,o nɔví lɛ́ɛ e mi mɛ̌ wɛ ká hɛn ɔ́ é ná sixú flín o ɖɔ masín ée doto vǐjinúmɛtɔ́ ɔ́ zǎnnyanádó tɔn ɔ́ é nɔ́ bló ɔ́,o nɔví lɛ́ɛ e mi mɛ̌ wɛ ká hɛn ɔ́ é ná sixú flín o ɖɔ masín ée doto vǐjinúmɛtɔ́ ɔ́ zǎnnyanádó tɔn ɔ́ é nɔ́ bló ɔ,86
+rel_007263,axi é nyí tɔkpá tɔn é nɔ́ bɛ́ jijɛ jlɔ́ gan tántɔn mɛ,axi e nyí tɔkpá tɔn é nɔ́ bɛ́ jijɛ jlɔ́ gan tántɔn mɛ,7
+rel_007686,aximɛ wɛ mǐ ɖe ɖo fí bɔ sɔ élɔ jí ɔ́ afɔkpa tɛnmɛ tɛnmɛ lɛ́ɛ wɛ è nɔ sa,aximɛ wɛ mǐ ɖe ɖo fí bɔ sɔ élɔ jí ɔ́ afɔkpa tɛnmɛ tɛnmɛ lɛ́ɛ wɛ è nɔ sa,6
+rel_007743,axisinɔ azɔ̌xwé ɔ́ tɔn lɛ́ɛ kɛ́ɖɛ́ wɛ ɖó acɛ bó ná gán zohún yětɔn lɛ́ɛ dó fí,axisinɔ azɔ̌xwé ɔ́ tɔn lɛ́ɛ kɛ́ɖɛ́ wɛ ɖó acɛ bó ná gán zohún yětɔn lɛ́ɛ dó fí,6
+rel_008026,ví lɛ́ɛ malɛnu lɛ́ɛ yě nyɔ́ kpɔ́n,ví lɛ́ɛ malɛnu lɛ́ɛ yě nyɔ́ kpɔ́n,15
+rel_008790,azɔ̌ví mɔ̌to ɖaxó kuntɔ́ lɛ́ɛ tɔn ɔ́ yě ɖo agban lɛ́ɛ ɖe sín mɔ̌to ɔ́ mɛ wɛ mɔ̌to ɖaxó ɔ́ mɛ wɛ,azɔ̌ví mɔ̌to ɖaxó kuntɔ́ lɛ́ɛ tɔn ɔ́ yě ɖo agban lɛ́ɛ ɖe sín mɔ̌to ɔ́ mɛ wɛ mɔ̌to ɖaxó ɔ́ mɛ wɛ,1
+rel_008812,azɔ̌wanú ée zohúnblóɖótɔ́ kpó zokɛkɛ́blóɖótɔ́ kpó lɛ́ɛ nɔ zán ɔ́ ɖíe,azɔ̌wanú ée zohúnblóɖótɔ́ kpó zokɛkɛ́blóɖótɔ́ kpó lɛ́ɛ nɔ zán ɔ́ ɖíe,2
+rel_009459,bónú è nǎ xo dɔ̌nkpɛvú é ɖo xá ɔ́ mɛ é kplé ɔ́ yě ɖó titomɛ ɖé ɖó te bó ná xo balon ɖo xá ɔ́ mɛ,bónú è nǎ xo dɔ̌nkpɛvú é ɖo xá ɔ́ mɛ é kplé ɔ́ yě ɖó titomɛ ɖé ɖó te bó ná xo balon ɖo xá ɔ́ mɛ,34
+rel_009991,cɔ́fu ée ɖo slá élɔ lɛ́ɛ mɛ ɔ́ yě bǐ sú hɔn ɖo samedi kpódó aklúnɔzángbe lɛ́ɛ kpó,cɔ́fu ée ɖo slá élɔ lɛ́ɛ mɛ ɔ́ yě bǐ sú hɔn ɖo samedi kpódó aklúnɔzángbe lɛ́ɛ kpó,8
+rel_010010,cɔ́fú e ɖo kɔ́ mɛ lɛ́ɛ bǐ nɔ́ nɔ súsú ɖo síbígbe lɛ́ɛ kpódó aklúnɔzángbe lɛ́ɛ kpó,cɔ́fu e ɖo kɔ́ mɛ lɛ́ɛ bǐ nɔ́ nɔ súsú ɖo síbígbe lɛ́ɛ kpódó aklúnɔzángbe lɛ́ɛ kpó,9
+rel_010087,dadá ce nɔ ɖa aɖǐ wǎnnɔ bó nɔ́ sa,dadá ce nɔ ɖa aɖǐ wǎnnɔ bó nɔ́ sa,15
+rel_010121,dadá sɛkpɔ́ fí mǐ já sɛ́ we dó boutique mɛ fí bɔ a nǎ xɔ nǔ ɖé nú mǐ a se a,dadá sɛkpɔ́ fí mǐ já sɛ́ we dó boutique mɛ fí bɔ a nǎ xɔ nǔ ɖé nú mǐ a se a,16
+rel_010439,dotó gán ajinɔnúmɛtɔ́ ɔ́ ɖɔ e ní nɔ́ ná atínsínsɛ́n é nɔ́ vɛ́sin ɔ́ nyɔ̌nu xoxónɔ́ ɔ́,dotó gán ajinɔnúmɛtɔ́ ɔ́ ɖɔ e ní nɔ́ ná atínsínsɛ́n é nɔ́ vɛ́sin ɔ́ nyɔ̌nu xoxónɔ́ ɔ́,25
+rel_010530,dotóo ce lanmɛ gbéjé nú mì tɔ́ ɔ́ ɖɔ má nyi alɔ nú jɛ nú vodúngbegbla yɔywɛ ɖé,dotóo ce lanmɛgbéjénúmɛtɔ́ ɔ́ ɖɔ má nyi alɔ nú jɛ nú vodúngbegbla yɔywɛ ɖé,10
+rel_010670,doto ɔ́ ɖɔ mì ɔ́ un ɖó ná ɖi zɔnlin kpɛɖé kpɛɖé gbɛ,doto ɔ́ ɖɔ mì ɔ́ un ɖó ná ɖi zɔnlin kpɛɖé kpɛɖé tɛgbɛ,31
+rel_010767,dotóxwé vǐ kpɛví lɛ́ɛ tɔn ée è nɔ ylɔ́ ɖɔ bonne espérance ɔ́ sín plaque ɖíe,dotóxwé vǐ kpɛví lɛ́ɛ tɔn ée è nɔ ylɔ́ ɖɔ bonne espérance ɔ́ sín plaque ɖíe,32
+rel_011449,fí élɔ́ ɔ́ akwɛ́sɛxwe xwé ɖaxó ɖokpó wɛ bɔ è nɔ lɛ́ vɔ́ nya kwɛ́ ɖo fí e è nɔ ylɔ́ ɖɔ banque internationale é dó agba tawun,fí élɔ́ ɔ́ akwɛ́sɛxwe xwé ɖaxó ɖokpó wɛ bɔ è nɔ lɛ́ vɔ́ nya kwɛ́ ɖo fí e è nɔ ylɔ́ ɖɔ bank international é dó agba tawun,28
+rel_011597,fí e mǐ ɖe ɔ́ é nɔ́ mɛ́ ní zǎn kú tlóló ɔ́ zogbɛ́n lɛ́ɛ bǐ nɔ́ tá,fí e mǐ ɖe ɔ́ é nɔ́ mɛ́ ní zǎn kú tlóló ɔ́ zogbɛ́n lɛ́ɛ bǐ nɔ́ tá,9
+rel_011687,fí wɛ un nɔ wá nu ahan ɖe gbadanu tɛgbɛ un nɔ wá fí e è nɔ nu ahan é nɔ jínjɔ́n ayǐ,fí wɛ un nɔ wá nu ahan ɖe gbadanu tɛgbɛ un nɔ wá fí e è nɔ nu ahan e nɔ jínjɔ́n ayi,64
+rel_011771,fí élɔ ɔ́ adoxwɛsá yovó tɔn ɔ́ ká ɖíe bɔ è jlǎ ɖó ganjí bɔ é nyɔ́ kpɔ́n,fí élɔ ɔ́ adoxwɛsá yovó tɔn ɔ́ ká ɖíe bɔ è jlǎ ɖó ganjí bɔ é nyɔ́ kpɔ́n,4
+rel_011804,fí élɔ ɔ́ azɔ̌xwé alɔkpa nabí ɖé wɛ ɖo fí bɔ yě nɔ́ bló ée nyí kpɛ́n kpódó kwɛ́ yíyí kpó sín nǔ ɖo fí nɛ́,fí élɔ ɔ́ azɔ̌xwé alɔkpa nabí ɖé wɛ ɖo fí bɔ yě nɔ́ bló ée nyí kpɛ́n kpódó kwɛ́ yíyí kpó sín nǔ ɖo fínɛ́,24
+rel_012141,fí énɛ ɔ́ un ɖo xwé lɛ́ɛ mɔ wɛ xɔ tɛnmɛ tɛnmɛ lɛ́ɛ lobɔ é ɖo tɔ tɛ́ntin bɔ un ɖo tɔjíhún ɖo tɔ ɔ́ jí,fí énɛ ɔ́ un ɖo xwé lɛ́ɛ mɔ wɛ xɔ tɛnmɛ tɛnmɛ lɛ́ɛ lobɔ é ɖo tɔ tɛ́ntin bɔ un ɖo tɔjíhún ɖo tɔ ɔ́ jí,28
+rel_012609,gan nabí mɛ wɛ hwevísatɔ́ sa hweví tɔn zǎnzǎn din ɛ,gan nabí mɛ wɛ hwevísatɔ́ sa hweví tɔn zǎnzǎn din ɛ,46
+rel_012647,gan nabí mɛ wɛ mɔ̌toblóɖótɔ́ ɔ́ wá bló mɔ̌to ɔ́ ɖó sɔ hwelɛ́kɔ,gan nabí mɛ wɛ mɔ̌toblóɖótɔ́ ɔ́ wá bló mɔ̌to ɔ́ ɖó sɔ hwelɛ́kɔ,2
+rel_012728,gan nabí mɛ xwe mǐtɔn ɔ́ fó sɔ nɛ́ ɔ́ gan nabí mɛ wɛ sɔ gbadanu lɛ́ɛ gan nabí mɛ wɛ mi fó,gan nabí mɛ xwe mǐtɔn ɔ́ fó sɔ nɛ́ ɔ́ gan nabí mɛ wɛ sɔ gbadanu ɔ́ gan nabí mɛ wɛ mi fó,16
+rel_012938,ganjí ɔ́ mǐ ná xo asíkpɛ́ nú mɛ̌si mǐtɔn ɖó é kpin tan ɖagbe nú mǐ,ganjí ɔ́ mǐ ná xo asíkpɛ́ nú mɛ̌si mǐtɔn ɖó é kpin tan ɖagbe nú mǐ,4
+rel_012978,ganvie sín to ɔ́ mɛ ɔ́ tɔ jí wɛ mɛ lɛ́ɛ bǐ nɔ́ sa nǔ ɖe a mɛ axisi kpó mɛ e já xwlé axi lɛ́ɛ bǐ kpó ɔ́ akló mɛ yě nɔ́ nɔ,ganvie sín to ɔ́ mɛ ɔ́ tɔ jí wɛ mɛ lɛ́ɛ bǐ nɔ́ sa nǔ ɖe a mɛ axisi kpó mɛ e já xwlé axi lɛ́ɛ bǐ kpó ɔ́ akló mɛ yě nɔ́ nɔ,22
+rel_013004,ganxixo nabí mɛ wɛ courant ná lɛ́kɔ wá cɛ́jú ko mɛ gúdo mɔ̌,ganxixo nabí mɛ wɛ courant ná lɛ́kɔ wá cɛ́jú ko mɛ gúdo mɔ̌,4
+rel_013156,gbadanu ɔ́ ná nyí ɖagbe nú mi mi tɛ́nkpɔ́n ní nyí mɔ̌ nú hɛ̌nnu mitɔn ɖésú kpódó vǐ mitɔn lɛ́ɛ kpó ɖésú,gbadanu ɔ́ ná nyí ɖagbe nú mi mi tɛ́nkpɔ́n ní nyí mɔ̌ nú hɛ̌nnu mitɔn ɖésú kpódó vǐ mitɔn lɛ́ɛ kpó ɖésú,2
+rel_013177,gbadaxi ɔ́ nɔ́ bɛ́ ɖo gan tɛ́nnɛ mɛ gbadanu ɔ́ ɖo gan tɛ́nnɛ mɛ gbadanu bɛsín gan ɛnɛ vlamɛ,gbadaxi ɔ́ nɔ́ bɛ́ ɖo gan tɛ́nnɛ mɛ gbadanu ɖo gan tɛ́nnɛ mɛ gbadanu bɛsín gan tɛ́nnɛ vlamɛ,59
+rel_013178,gbadaxi ɔ́ nɔ́ bɛ́ ɖo gan tɛ́nwe mɛ gbadanu tɔn,gbadaxi ɔ́ nɔ́ bɛ́ ɖo gan tɛ́nwe mɛ gbadanu tɔn,2
+rel_013305,gbɔjɛtɛn ɖé lɛ́ɛ ɖe bɔ a mɔ lě ɔ́ awǎjijɛ nɔ sɔ́ mɛ xɔ ɔ́ mɛ nyɔ́ kpɔ́n azinkpo lɛ́ɛ yě có nyɔ́ kpɔ́n,gbɔjɛtɛn ɖé lɛ́ɛ ɖe bɔ a mɔ lě ɔ́ awǎjijɛ nɔ sɔ́ mɛ xɔ ɔ́ mɛ nyɔ́ kpɔ́n azinkpo lɛ́ɛ yě có nyɔ́ kpɔ́n,3
+rel_013347,gbɔjɛ́ gán xo bɔ mǐ wá sin nu gbé ɖo pɔ́npi nu hwɛ̌ có é ná yí xɔ nǔ ɖu,gbɔjɛganxobɔmǐwásinnugbé ɖo pɔ́npi nu hwɛ̌ có é ná yí xɔ nǔ ɖu,43
+rel_013378,gbɔjɛtɛn élɔ́ ɔ́ é bló fí e mɛ lɛ́ɛ nɔ wá to ɖó ɔ́ ɖe bɔ azinkpo ɖo fínɛ́ kpɔ́ɔ́ divan lɛ́ɛ ɖo fínɛ sinmɛ amamú sinmɛ koklójó wěwé élɔ ɔ́ mɛ,gbɔjɛtɛn élɔ́ ɔ́ é bló fí e mɛ lɛ́ɛ nɔ wá to ɖó ɔ́ ɖe bɔ azinkpo ɖo fínɛ́ kpɔ́ɔ́ divan lɛ́ɛ ɖo fínɛ sinmɛ amamú sinmɛ koklójó élɔ mɛ,91
+rel_013407,gbɔjɛzángbe lɛ́ɛ wɛ nyí síbígbe lɛ́ɛ kpódó aklúnɔzángbe lɛ́ɛ kpó,gbɔjɛzángbe lɛ́ɛ wɛ nyí síbígbe lɛ́ɛ kpódó aklúnɔzángbe lɛ́ɛ kpó,2
+rel_013814,glɛdɛ̌ sín hǔn ɔ́ kɔn nɛ́ è ɖe nɛ́ bɔ mǐ kpɔ́n yɛ ɔ́ jí ɔ́ mǐ mɔ mɛ lɛ́ɛ ɖo ayǐjínjɔ́n kpɔ́ɔ́ bɔ glɛdɛ̌ ɔ́ ɖo we ɖú wɛ,glɛdɛ̌ sín hǔn ɔ́ kɔn nɛ́ è ɖe nɛ́ bɔ mǐ kpɔ́n yɛ ɔ́ jí ɔ́ mǐ mɔ mɛ lɛ́ɛ ɖo ayǐjínjɔ́n kpɔ́ɔ́ bɔ glɛdɛ̌ ɔ́ ɖo we ɖú wɛ,3
+rel_013919,gɔ̌ alɔ nú mì nú má mɔ kwɛ́ nabí é ɖo akɔ́nta ce mɛ ɔ́ alǒkanmaɖósíké ɔ́ wɛ nyí yǎyá atɔ́ɔ́n afɔtɔn afɔtɔn nukún ɖokpó afɔtɔn nukún we afɔtɔn nukún atɔn,gɔ̌ alɔ nú mì nú má mɔ kwɛ́ nabí é ɖo akɔ́nta ce mɛ ɔ́ alǒkanmaɖósíké ɔ́ wɛ nyí yǎyá atɔ́ɔ́n afɔtɔn afɔtɔnnukún ɖokpó afɔtɔn nukún we afɔtɔn nukún atɔn,7
+rel_013945,gɛlɛdɛ̌ élɔ́ ɔ́ é dó awu tɔn bɔ vɔvɔ sukpɔ́ ɖé mɛ sinmɛ tɛnmɛ tɛnmɛ ɖé mɛ bɔ é ɖo we ɖú wɛ bo ɖo lilɛ lílɛ́ wɛ bɔ mɛcɔ́tɔ́ tɔn ɖo akpá tɔn,gɛlɛdɛ̌ élɔ́ ɔ́ é dó awu tɔn bɔ vɔvɔ sukpɔ́ ɖé mɛ sinmɛ tɛnmɛ tɛnmɛ ɖé mɛ bɔ é ɖo we ɖú wɛ bo ɖo lilɛ lílɛ́ wɛ bɔ mɛcɔ́tɔ́ tɔn ɖo akpá tɔn,7
+rel_013996,hansinɔ lɛ́ɛ yí han gbe nú han ɖagbe ɖé,hansinɔ lɛ́ɛ yí han gbe nú han ɖagbe ɖé,1
+rel_014752,toví lɛ́ɛ ɔ́ yě ji yě ɖo zǎnzǎn gan ɛnɛ mɛ bɔ è ji mɛ ɖokpó bɔ cɛ́jú atɔ́ɔ́n gúdó ɔ́ è ji mɛ wegɔ́ ɔ́,vǐ lɛ́ɛ ɔ́ yě ji yě ɖo zǎnzǎn gan ɛnɛ mɛ bɔ è ji mɛ ɖokpó bɔ cɛ́jú atɔ́ɔ́n gúdó ɔ́ è ji mɛ wegɔ́ ɔ́,18
+rel_014970,jlɛ yětɔn syɛ́n ǎ xó yětɔn sín ajɔ̌ ɖó alisá ɖó yě ɖe mɔ̌,jlɛ yětɔn syɛ́n ǎ xó yětɔn sín ajɔ̌ ɖó alisá ɖó yě ɖe mɔ̌,80
+rel_015225,jɔhɔn jɔwé ɔ́ tɔn ɔ́ é nɔ́ nyi tawun zǎnzǎn tɛɛn é nɔ́ fá káká káká,jɔhɔn jɔwé ɔ́ tɔn ɔ́ é nɔ́ nyi tawun zǎnzǎn tɛɛn é nɔ́ fá káká káká,8
+rel_015276,jɔhɔn ɔ́ nɔ́ sɔ́ kɔkútijǐɖoalikpléhǔntɛ,jɔhɔn ɔ́ nɔ́ sɔ́ kɔ́ kútujǐɖo alikpléhɔ̌ntɛn,65
+rel_015509,kan élɔ ɔ́ é ɖíe bɔ yě bla ɖó nǔ mɛ kéwun kéwun bɔ é gbɔn vo é ɖě ɖo fínɛ bɔ é cí ɖi éyɛ́ wé hú ée kpo lɛ́ɛ,kan élɔ ɔ́ é ɖíe bɔ yě bla ɖó nǔ mɛ kéwun kéwun bɔ é gbɔn vo é ɖě ɖo fínɛ bɔ é cí ɖi éyɛ́ wé hú e kpo lɛ́ɛ,50
+rel_016394,kwlítɔ́ má tunwun avɔ kwɛ́ cóbɔ é jɛ agunmɛ ɔ́ è ka nɔ kpa ɛ,kwlítɔ́ má tunwun avɔ kwɛ́ cóbɔ é jɛ agunmɛ ɔ́ è ka nɔ kpa ɛ,12
+rel_016408,kwlítɔ́ vodún élɔ ɖó bǎ nú mì gbe ɖokpó,kwlítɔ́ vodún élɔ ɖó bǎ nú mì gbe ɖokpó,1
+rel_017092,kɛkɛ́blóɖótɔ́ alǒ mɔ̌toblóɖótɔ́ ɔ́ é nɔ́ dó jɔhɔn kɛkɛ́fɔ alǒ mɔ̌tofɔ ée gblé ɖo azɔ̌xwé tɔn nukɔn ɔ́ mɛ,kɛkɛ́blóɖótɔ́ alǒ mɔ̌toblóɖótɔ́ ɔ́ é nɔ́ dó jɔhɔn kɛkɛ́fɔ alǒ mɔ̌tofɔ ée gblé ɖo azɔ̌xwé tɔn nukɔn ɔ́ mɛ,2
+rel_017343,lanmɛnánɔganjízɔwatɔ́ ɔ́ cyɔ́n nǔ awɔntín nu lobɔ azinzɔnnɔ e mlɔ́ ayǐ ɔ lɔ bló nǔ ɖokpó ɔ́,lanmɛnánɔganjízɔwatɔ́ ɔ́ cyɔ́n nǔ awɔntín nu lobɔ azinzɔnnɔ e mlɔ́ ayǐ ɔ lɔ bló nǔ ɖokpó ɔ́,7
+rel_017546,lɛ̌ kɔ nú kwɛ́ e un sɛ́dó gbɔn gǔdo din ɖó animɛlo zéro cinq vingt vingt jí,lɛ̌ kɔ nú kwɛ́ e un sɛ́dó gbɔn gǔdo din ɖó animɛlo zéro jí,8
+rel_017712,mawu mavɔmavɔ yǐ vosisa ce lɛ́ɛ bo hwlɛ́n mɛ sín kɛntɔ́ lɛ́ɛ lɔ mɛ,mawu mavɔmavɔ yǐ vosisa ce lɛ́ɛ bo hwlɛ́n mɛ sín kɛntɔ́ lɛ́ɛ lɔ mɛ,1
+rel_017771,mi bló dɛ̌dɛ̌ nú sín ɔ́ mi se a mi hɛn mi ma da ayihún ɖo sin ɔ́ kɔn ó,mi bló dɛ̌dɛ̌ nú sín ɔ́ mi se a mi ma da ayihún ɖo sin ɔ́ kɔn ó,58
+rel_017842,mi fɔ́n ganjí a tɔ́ ce un wá kpowun bo ná kpɔ́n ɖě mi ɖe gbɔn ɔ́ wɛ,mi fɔ́n ganjí a tɔ́ ce un wá kpowun bo ná kpɔ́n ɖě mi ɖe gbɔn ɔ́ wɛ,1
+rel_017866,mi gbɔjɛ́ kpɛɖé cóbó lɛ́ vɔ́ ɖidó ali ɔ́ ɖiga ɖésú,mi gbɔjɛ́ kpɛɖé cóbó lɛ́ vɔ́ ɖidó ali ɔ́ ɖiga ɖésú,2
+rel_018125,mi kú dó azɔ̌ mi kú dó mɛyíyí é cí ɖi un ɖo xwé cé gbe ɖésúnɔ ɖɔhun,mi kú dó azɔ̌ mi kú dó mɛyíyí é cí ɖi un ɖo xwé ce gbe ɖésúnɔ ɖɔhun,16
+rel_018475,mi ní nɔ́ nu sin sukpɔ́ cónú é nɔ́ xo gan ayizɛ́n gbadanu tɔn má nyí mɔ̌ ǎ é vɛ́ ná nɔ́ sin mi ɖo zǎn mɛ,mi ní nɔ́ nu sin sukpɔ́ cónú é nɔ́ xo gan ayizɛ́n gbadanu tɔn má nyí mɔ̌ ǎ é bó ná nɔ́ sin mi ɖo zǎn mɛ,63
+rel_018906,myɔ lɛ́ɛ nɔ́ tá nú zǎn jɛ bibɔ jí ɔ́,myɔ lɛ́ɛ nɔ́ tá nú zǎn jɛ bibɔ jí ɔ́,3
+rel_019258,mǐ kó jlá nɔtɛn ɔ ɖó sín tɛníígbe ɖokpó ɖó sókanmɛ fí wɛ yě já ɖu xwe ɖaxó ɔ́ ɖe,mǐ kó jlá nɔtɛn ɔ ɖó sín tɛníígbe ɖokpó ɖó sókanmɛ fí wɛ yě já ɖu xwe ɖaxó ɔ́ ɖe,5
+rel_019535,mǐ mɔ asyá to ɖokpó tɔn asyá élɔ ɔ́ nyɔ́ kpɔ́n tawun bó ɖó sinmɛ wěwé bó ɖó sinmɛ amamú vɔvɔ tɔn ɖo tó nu,mǐ mɔ asyá to ɖokpó tɔn asyá élɔ ɔ́ nyɔ́ kpɔ́n tawun bó ɖó sinmɛ wěwé bó ɖó sinmɛ amamú vɔvɔ tɔn ɖo tó nu,26
+rel_020714,mǐ mɔ zinkpo ɖɛkpɛ ɖɛkpɛ ɖé bɔ ɖě ɖó sinmɛ vɔvɔ ɖě ɖó sinmɛ fɛ́sinnɔ é nɔ́ jínjɔ́n ayǐ jínjɔ́n mɛ ɔ́ é nɔ́ nyɔ́ tawun,mǐ mɔ zinkpo ɖɛkpɛ ɖɛkpɛ ɖé bɔ é ɖó sinmɛ vɔvɔ ɖě ɖó sinmɛ fɛ́sin é nɔ́ jínjɔ́n ayǐ jínjɔ́n mɛ ɔ́ é nɔ́ nyɔ́ tawun,49
+rel_020762,mǐ mɔ ɖiɖe ɖokpó ɖiɖe élɔ ɔ́ asyá wɛ asyá élɔ ɖi to ɖokpó tɔn wiwi ɖo do bɔ wěwé ɖo tɛ́ntin bɔ wěwé ɔ́ sín tɛ́ntin ɔ́ è ɖe xɛví ɖé bɔ é nyí koklójónɔ bó ɖé mɛ bɔ vɔvɔ ɖo aga tɔn,mǐ mɔ ɖiɖe ɖokpó ɖiɖe élɔ ɔ́ asyá wɛ asyá élɔ ɖi to ɖokpó tɔn wiwi ɖo do bɔ wěwé ɖo tɛ́ntin bɔ wěwé ɔ́ sín tɛ́ntin ɔ́ è ɖe xɛví ɖé bɔ é nyí koklójónɔ bó ɖé mɛ bɔ vɔvɔ ɖo aga tɔn,6
+rel_020906,mǐ ná to nǔ e è ɖǒ ná nɔ́ bló ɖo bǐbɛ́ mɛ aklúnɔ́zángbla ɖokpó ɖokpó tɔn ɔ́,mǐ ná to nǔ e ɖó ná nɔ́ bló ɖo bǐbɛ́ mɛ aklúnɔ́zángbla ɖokpó ɖokpó tɔn ɔ́,46
+rel_020948,mi ní má nɔ ɖi gwě nǎ dó ná nǔ nǔbyɔ́ɖutɔ́ lɛ́ɛ ó ɖó mawǔ zɔ́ wɛ,mi ní má nɔ ɖi gwě nǎ dó ná nǔ nǔbyɔ́ɖutɔ́ lɛ́ɛ ó ɖó mawǔ zɔ́ wɛ,2
+rel_021396,mǐ nɔ́ ɖu nǔ ɖó kpɔ́ hwebǐnu ɖo gbadanu lɛ́ɛ gan tántɔn mɛ ayǐ é ná hɔ́n ɔ́ bǐ,mǐ nɔ́ ɖu nǔ ɖó kpɔ́ hwebǐnu ɖo gbadanu lɛ́ɛ gan tántɔn mɛ ayǐ é ná hɔ́n ɔ́ bǐ,5
+rel_021506,mǐ xo ballon sín quatorze heures káká wá dix sept heure,mǐ xo ballon sín káká wá e,44
+rel_022057,mɔ̌to ɖaxó lɛ́ɛ ɔ́ yě nɔ́ gbɔn toxo ɔ́ mɛ ɖo zǎn tɛ́ntin,mɔ̌to ɖaxó lɛ́ɛ ɔ́ yě nɔ́ gbɔn toxo ɔ́ mɛ ɖo zǎn tɛ́ntin,3
+rel_022374,mɛ e nɔ sa nǔ ɖo alikpléhɔ̌nkantɛn lɛ́ɛ ɔ́ é ɖo atínkúnsínsɛ́n zé xlɛ́ mɛ lɛ́ɛ ɖɔ yě ní xɔ,mɛ e nɔ sa nǔ ɖo alikpléhɔ̌nkantɛn lɛ́ɛ ɔ́ é ɖo atínkúnsínsɛ́n zé xlɛ́ mɛ lɛ́ɛ ɖɔ yě ní xɔ,5
+rel_022822,mɛ ɖaxó nǔɖuɖu ɖě mi byɔ́ nǔɖuɖu ɔ́ nɛ́ un ko ɖa bo sɔ́ wá ɖó távo ɔ́ jí nɛ́ mi kpɔ́n mɛ ganjí ɔ́ mi ná mɔ feví e mi zɔ́n ɔ́ mɔ̌ ɖokpó ɔ́ degɔn ɔ́ lɔ mɔ̌ ɖé mɛ,mɛ ɖaxó nǔɖuɖu ɖě mi byɔ́ nǔɖuɖu ɔ́ nɛ́ un ko ɖa bo sɔ́ wá ɖó távo ɔ́ jí nɛ́ mi kpɔ́n mɛ ganjí ɔ́ mi ná mɔ feví e mi zɔ́n ɔ́ mɔ̌ ɖokpó ɔ́ degɔn ɔ́ lɔ mɔ̌ ɖé mɛ,10
+rel_022844,mɛ ɖokpó ɖo tɔ xo wɛ bɔ mɛɖévo ka jɛ te bo wún ahan ɖó nǔ mɛ bo ɖo sísɔ́ nú mɛ e ɖo tɔ ɔ́ mɛ wɛ,mɛ ɖokpó ɖo tɔ xo wɛ bɔ mɛɖévo ka jɛ te bo wún ahan ɖó nǔ mɛ bo ɖo sísɔ́ nú mɛ e ɖo tɔ ɔ́ mɛ ɔ́,38
+rel_022983,mɛwito ée è nɔ ylɔ́ ɖɔ jupe ɔ́ sín asyá ɖíe,mɛwito ée è nɔ ylɔ́ ɖɔ jupe ɔ́ sín asyá ɖíe,40
+rel_022985,mɛwito ée è nɔ ylɔ́ ɖɔ maroc ɔ́ sín asyá ɖíe,mɛwito ée è nɔ ylɔ́ ɖɔ maroc ɔ́ sín asyá ɖíe,6
+rel_022994,xo ɔ́ é ɖo atín kpa wɛ,xo ɔ́ é ɖo atín kpa wɛ,24
+rel_023012,mɛɖaxó ɔ́ kplá sáki tɔn ɖó kɛkɛ́ ɔ́ sín awakɔ,mɛɖaxó ɔ́ kplá sáki tɔn ɖó kɛkɛ́ ɔ́ sín awakɔ,10
+rel_023423,na wá blá xá mi a un jǎwe ná wá dó alɔ mì bɔ mǐ ná blá timati ɔ́ mi se a,na wá blá xá mi a un jǎwe ná wá dó alɔ mì bɔ mǐ ná blá timati ɔ́ mi se a,4
+rel_023685,nyaví kpɛví ɔ́ é hɛn bonbon ɖó alɔmɛ bo ɖo ɖǐɖɔɖíɖɔ́ wɛ bonbon vɔvɔ ɖé bo lɛ́ víví tawun,nyaví kpɛví ɔ́ é hɛn bonbon ɖó alɔmɛ bo ɖo ɖǐɖɔɖíɖɔ́ wɛ bonbon vɔvɔ ɖé bo lɛ́ víví tawun,6
+rel_023890,nyibú lan ɔ́ é nɔ́ víví tawun,nyibú lan ɔ́ é nɔ́ víví tawun,4
+rel_024308,nyɔ̌nu xoxónɔ lɛ́ɛ yě ɖo ná nɔ yi da adɔgo hwɛhwɛ hwɛhwɛ hwenu ɖě nú yě ɖo xo ɔ́,nyɔ̌nu xoxónɔ lɛ́ɛ yě ɖo ná nɔ yi da adɔgo hwɛhwɛ hwɛhwɛ hwenu ɖě yě ɖo xo ɔ́,25
+rel_024312,nyɔ̌nu xoxónɔ lɛ́ɛ ɖó ná nɔ́ yi dotóxwé bɔ yě na nɔ́ da adɔgo yětɔn hwɛhwɛ hwɛhwɛ,nyɔ̌nu xoxónɔ lɛ́ɛ ɖó ná nɔ́ yi dotóxwé bɔ yě na nɔ́ da adɔgo yětɔn hwɛhwɛ hwɛhwɛ,12
+rel_024677,nyɔ̌nuzángbe ɔ́ axigban lɛ́ɛ sín wǐwá ɖo zohúnglí tɛn sín azǎn wɛ é nyí,nyɔ̌nuzángbe ɔ́ axigban lɛ́ɛ sín wǐwá ɖo zohúnglí tɛn sín azǎn wɛ é nyí,5
+rel_024888,un ná yi kpɔ́n tánti ce ɖo vodúngbe gbadanu é nyɔ́ ni ganjí ǎ,un ná yi kpɔ́n tánti ce ɖo vodúngbe gbadanu é nyɔ́ ni ganjí ǎ,17
+rel_025075,nú è sɛ́ kwɛ́ sɛ́dó alǒkan towe jí ɔ́ a nɔ yí wɛn tɔn a,nú è sɛ́ kwɛ́ sɛ́dó alǒkan towe jí ɔ́ a nɔ yí wɛn tɔn a,7
+rel_025083,é ma kpɔ́n te ɔ́ sɔ ɔ́ mi lɛ́kɔ wá é ma kpɔ́n te ɔ́ sɔ ɔ́ mi lɛ́kɔ wá,é ma kpɔ́n te ɔ́ sɔ ɔ́ mi lɛ́kɔ wá é ma kpɔ́n te ɔ́ sɔ ɔ́ mi lɛ́kɔ wá,18
+rel_025091,nú gbɛtɔ́ tɔn xo ɔ́ è nɔ sɔ́ azinzɔnnɔ wá nú dotóo ɔ́,nú a tɔ́ tɔn xo ɔ́ è nɔ sɔ́ azinzɔnnɔ nú doto ɔ́,58
+rel_025292,nú un ɖɔ xó ɖo axi ɔ́ mɛ ɔ́ yě nɔ́ ɖɔ gbe ce kún nyɔ́ ó ɖó gbe ce yi aga bɔ nɛ̌ un ka sixú bló gbɔn,nú un ɖɔ xó ɖo axi ɔ́ mɛ ɔ́ yě nɔ́ ɖɔ gbe ce kún nyɔ́ ó ɖó gbe ce yi aga bɔ nɛ̌ un ka sixú bló gbɔn,1
+rel_025302,nú vǐ kpɛví ɔ́ é má sɛ tɛn ɖo adɔgo ɔ́ mɛ ǎ é nɔ́ kpácá mì tawun,nú vǐ kpɛví ɔ́ é má sɛ tɛn ɖo adɔgo ɔ́ mɛ ǎ é nɔ́ kpácá mì tawun,15
+rel_025368,nú è sɛ́ akwɛ́ dó portable towe jí ɔ́ a nɔ mɔ message wɛ a,nú è sɛ́ akwɛ́ dó portable towe jí ɔ́ a nɔ mɔ message wɛ a,5
+rel_026152,nǔ nɔ́ cikɔ nú ajoví sín nɛgbé ɔ́ sín hwenu e é hɛn adɔgo é,nǔ nɔ́ cikɔ nú ajoví sín nɛgbé ɔ́ sín hwenu e é hɛn adɔgo é,15
+rel_026209,nǔ tɛ́ nǎ si bló nú vǐ ce ma sɔ́ ɖo nǔ ɖu wɛ sín zǎnzǎn ǎ,nǔ tɛ́ nǎ si bló nú vǐ ce ma sɔ́ ɖo nǔ ɖu wɛ sín zǎnzǎn ǎ,31
+rel_026464,nǔhwɛ́nkún lɛ́ɛ nɔ́ ná vǐví víví nǔɖuɖu e è nɔ ɖa ɖo glekɔ́xwé lɛ́ɛ ɖo to mǐtɔn mɛ,nǔhwɛ́nkún lɛ́ɛ nɔ́ ná vǐví víví nǔɖuɖu e è nɔ ɖa ɖo glekɔ́xwé lɛ́ɛ ɖo to mǐtɔn mɛ,13
+rel_026518,nǔkplɔ́nmɛtɔ́ ɔ́ é nɔ́ kplɔ́n nǔ e azɔ̌mɛví lɛ́ɛ na hɛn é kpódó fífá kpó nú azɔ̌mɛví lɛ́ɛ́,nǔkplɔ́nmɛtɔ́ ɔ́ é nɔ́ kplɔ́n nǔ e azɔ̌mɛví lɛ́ɛ na hɛn é kpódó fífá kpó nú azɔ̌mɛví lɛ́ɛ,48
+rel_026628,nǔsatɔ́ mi wá sa agɔnkɛ́ agɔnkɛ́ ba wɛ un ɖe kpó kwékwe kpó,nǔsatɔ́ mi wá sa agɔnkɛ́ agɔnkɛ́ ba wɛ un ɖe kpó kwékwe kpó,35
+rel_026862,nǔtɔtɔ́ nɔ́ lɛ́ zé hwenu tɔn bǐ bó nɔ dó tɔ nǔ ná,nǔtɔtɔ́ nɔ́ lɛ́ zé hwenu tɔn bǐ bó nɔ dó tɔ nǔ ná,7
+rel_027101,nǔxixo mǐtɔn vɛ́ kpínkpɔ́n nú mɛɖé ǎ mi wá agun tó lobo wá kpɔ́n nu,nǔxixo mǐtɔn vɛ́ kpínkpɔ́n nú mɛɖé ǎ mi wá agun tó lobo wá kpɔ́n nu,2
+rel_027325,nǔɖuɖu ɖagbe mɔ̌likún bɔ è ɖa bɔ é jɛ acɔ́ bɔ é fɔ azin atɔn kɔn nyi é jí mǐ na ɖu nǔ din tawun,nǔɖuɖu ɖagbe mɔ̌likún bɔ è ɖa bɔ é jɛ acɔ́ bɔ é fɔ azin atɔn kɔn nyi é jí mǐ na ɖu nǔ din tawun,12
+rel_027397,nǔɖuɖu satɛn wɛ nyí fí élɔ́ mɛ bɔ nǎwe ɔ́ ɖo nǔɖuɖu sa wɛ,nǔɖuɖu satɛn wɛ nyí fí élɔ́ mɛ bɔ nǎwe ɔ́ ɖo nǔɖuɖu sa wɛ,9
+rel_027492,nɔ ce nɔ ɖa zǎnzǎn núɖuɖu zǎnzǎn lɛ́ɛ tɛgbɛ káká na yi gan tɛ́nwe zǎnzǎn tɔn mɛ ɔ́ é kó nɔ sɔgbe,nɔ ce nɔ ɖa zǎnzǎn núɖuɖu zǎnzǎn lɛ́ɛ tɛgbɛ káká na yi gan tɛ́nwe zǎnzǎn tɔn mɛ ɔ́ é kó nɔ sɔgbe,44
+rel_027555,nɔ ce ɔ́ é yi gletoxo ɔ́ mɛ sɔ e wáyi é zǎnzǎn,nɔ ce ɔ́ é yi gletoxo ɔ́ mɛ sɔ e wáyi é zǎnzǎn,15
+rel_027765,nɔví ce nyɔ̌nu ɔ́ é nɔ́ ɖa gbadanuɖúɖu ɔ́ ɖo gan tɛ́nwe wɛ,nɔví ce nyɔ̌nu ɔ́ é nɔ́ ɖa gbadanuɖúɖu ɔ́ ɖo gan tɛ́nwe wɛ,41
+rel_028077,mi gbɔn bɔ kɔ towe ka myá sɔ hwesivɔ́ xó we wɛ a gbɔn bɔ kɔ towe myá hwesivɔ́ xó we wɛ a a,mi gbɔn bɔ kɔ towe ka myá sɔ hwesivɔ́ xó we wɛ a gbɔn bɔ kɔ towe myá hwesivɔ́ xó we wɛ a a,108
+rel_028150,nɛ̌ ká gbɔn bɔ nǔɖuɖu a sa nú mì égbe ɔ́ ká hwe sɔ tɔn a sa nú mì ɔ́ ká su ganjí,nɛ̌ ká gbɔn bɔ nǔɖuɖu a sa nú mì égbe ɔ́ ká hwe sɔ tɔn a sa nú mì ɔ́ ká su ganjí,2
+rel_028154,nɛ̌ ká gbɔn bɔ un ka nɔ jɛ ɖě sukpɔ́ nú hwesivɔ́ má ɖe ǎ é,nɛ̌ ká gbɔn bɔ un ka nɔ jɛ dě sukpɔ́ nú hwesivɔ́ má ɖe ǎ é,37
+rel_028226,nɛ̌ na bló bɔ wezun ɔ́ ma ná xo wǔtú ce din nɛ̌ na bló gbɔn,nɛ̌ na bló bɔ wezun ɔ́ ma ná xo wǔtú ce din nɛ̌ na bló gbɔn,29
+rel_028248,nɛ̌ un hɛn ɔ́ un ka ná wlíbo nú agbaza ce ɖó hwesivɔ́ élɔ wú gbɔn,nɛ̌ un hɛn ɔ́ un ka ná wlíbo nú agbaza ce ɖó hwesivɔ́ élɔ wú gbɔn,2
+rel_028425,dantɔkpá sín axi ɔ́ énɛ mi mɔ bɔ jǐ ɔ́ ja káká bɔ sin gɔ́ fí bǐ sin ɔ́ wá ɖó sinmɛ amamú,dantɔkpá sín axi ɔ́ énɛ mi mɔ bɔ jǐ ɔ́ ja káká bɔ sin gɔ́ fí bǐ sin ɔ́ wá ɖó sinmɛ amamú,2
+rel_028549,robe tɔn élɔ ɔ́ é nyɔ́ kpɔ́n tawun bó nɔ́ kɛn bó nyɔ́ nú xwe ɔ́,robe tɔn élɔ ɔ́ é nyɔ́ kpɔ́n tawun bó nɔ́ kɛn bó nyɔ́ nú xwe ɔ́,21
+rel_028820,sin e mi kwɛ́ sín do wíwá gǔdo gǔdo tɔn yi aga nú xwe atɔ́ɔ́n,mi kwɛ́ sín do wíwá gǔdo gǔdo tɔn yi aga nú xwe atɔ́ɔ́n,53
+rel_028891,mǐ mɔ sín sɔ ɖó adɔgo tɔn nɔ vɛ́ ni tawun siká ɖu nǔ ɖě ǎ sín sɔ ɖó adɔgo tɔn nɔ vɛ́ ni tawun,sín sɔ ɖó adɔgo tɔn nɔ vɛ́ ni tawun siká ɖu nǔ ɖě ǎ sín sɔ ɖó adɔgo tɔn nɔ vɛ́ ni tawun,42
+rel_029150,salaɔ́mɛ ɔ́ nɔ́ zawě nú zǎn vɛ́ kó kú kpowun ɔ́,sala ɔ́ mɛ ɔ́ nɔ́ zawě nú zǎn vɛ́ kó kú kpowun ɔ́,21
+rel_029385,sín hwenu xó énɛ ɔ́ bɛ́ ɔ́ é jɛ́n mǐ ɖo tamɛ lin ɖé wú wɛ bo mɔ ɖɔ nǔ e ɖo jijɛ wɛ élɔ din ɔ́ hwenu gbigbɔ sín xó ɖíe ka lɛ́ yá é mɛ,sín hwenu e é ɔ́ bɛ́ ɔ́ é jɛ́n mǐ ɖo tamɛ lin ɖé wú wɛ bo mɔ ɖɔ nǔ e ɖo jijɛ wɛ élɔ din ɔ́ hwenu gbigbɔ sín xó ɖíe ka lɛ́ yá é mɛ,13
+rel_029447,sín sun we ɖíe ɔ́ mǐ jɛ jǐ mɔ jí jǐ ɖo jija wɛ,sín sun we ɖíe ɔ́ mǐ jɛ jǐ mɔ jí jǐ ɖo jija wɛ,6
+rel_029625,súnnu kpó nyɔ̌nu kpó éyɛ́ ɔ́ asú kpó asi kpó jɛ́n yě ká nyí dóó a,súnnu kpó nyɔ̌nu kpó éyɛ́ ɔ́ asú kpó asi kpó jɛ́n yě ká nyí dóó a,23
+rel_029808,sɔ́ e nyɔ́ ɖɛkpɛ ɖo sɔ́ lɛ́ɛ bǐ mɛ ɔ́ nɛ́ mawu é nyɔ́ ɖɛkpɛ tawun,sɔ́ e nyɔ́ ɖɛkpɛ ɖo sɔ́ lɛ́ɛ bǐ mɛ ɔ́ nɛ́ mawu é nyɔ́ ɖɛkpɛ tawun,14
+rel_029841,sɔ́kpozǐn sukpɔ́ tawun ɖo mɔ̌likúnti élɔ mɛ,sɔ́kpozǐn sukpɔ́ tawun ɖo mɔ̌likúnti élɔ mɛ,5
+rel_030121,sɛ́ caki atɔ́ɔ́n sɛ́dó flora ɖo kpɛ́n yǎyá ɖokpó gban atɔ́ɔ́n kanwe ɛnɛ ko atɔ́ɔ́n ko nukún atɔn jí,sɛ́ caki atɔ́ɔ́n sɛ́dó flora ɖo kpɛ́n yǎyá ɖokpó gban atɔ́ɔ́n kanwe ɛnɛ ko atɔ́ɔ́n ko nukún atɔn jí,6
+rel_030718,ɖagbe é nyɔ́ kpɔ́n mɛ asyá é nyɔ́ tawun,ɖagbe é nyɔ́ kpɔ́n mɛ asyá é nyɔ́ tawun,32
+rel_031086,tɔ élɔ ɔ́ é dó agba tawun bó nyí tɔ ɖaxo bɔ atínkan lɛ́ɛ ɔ́ lɛ́lɛ̌ dó e bɔ só ɖaxó ɖokpó ɖo akpá tɔn sin nɔ sa sín só ɔ́ mɛ wá tɔ dodo ɔ́ mɛ,tɔ élɔ ɔ́ é dó agba tawun bó nyí tɔ ɖaxo bɔ atínkan lɛ́ɛ ɔ́ lɛ́lɛ̌ dó e bɔ só ɖaxó ɖokpó ɖo akpá tɔn sin nɔ sa sín só ɔ́ mɛ wá tɔ dodo ɔ́ mɛ,5
+rel_031295,tɔ́ cé nɔ hun radio tɔn tɛgbɛ tɛgbɛ vingt heure mɛ,tɔ́ cé nɔ hun radio tɔn tɛgbɛ tɛgbɛ mɛ,45
+rel_031435,un mɔ axi jijɛ ɖokpó bɔ gbɛtɔ́ lɛ́ɛ sukpɔ́ ɖé mɛ tawun bó ɖo teví yigbadénǔɖesawɛ,un mɔ axi jijɛ ɖokpó bɔ gbɛtɔ́ lɛ́ɛ sukpɔ́ ɖé bó ɖo teví gbadé nǔ e sa wɛ,72
+rel_031658,un dó kú nú mi tlala nú hwenu ɖě mi sɔ́ lobo nɔ dó alɔ mì bɔ ná dó sixú ɖó nukɔn ɖo azɔ̌ ce mɛ é,un dó kú nú mi tlala nú hwenu ɖě mi sɔ́ lobo nɔ dó alɔ mì bɔ ná dó sixú ɖó nukɔn ɖo azɔ̌ ce mɛ é,56
+rel_032132,un jló ná yí caki ko atɔ́ɔ́n nyi kan nú alǒkan zéro un soixante treize trente quatre soixante dix sept,un jló ná yí caki ko atɔ́ɔ́n nyi kan nú alǒkan e,23
+rel_032169,un jló ná zé caki ko ɖó ayǐ ɖó alǒkanmaɖósí élɔ jí zéro six quarante trois quarante quatre quarante cinq quarante,un jló ná zé caki ko ɖó ayǐ ɖó alǒkanmaɖósí élɔ jí a,25
+rel_032549,un mɔ agbadé mimɛ ayizɛ́n,un mɔ agbadé mimɛ ayizɛ́n,1
+rel_032610,un mɔ akwɛ́ wěmanɔ we gbɛxóxó ɔ́ mɛ tɔn kpó,un mɔ akwɛ́ wěmanɔ we gbɛxóxó ɔ́ mɛ tɔn kpó,8
+rel_032720,un mɔ asyá to japon tɔn,un mɔ asyá to japon tɔn,1
+rel_032735,un mɔ asyá to ɖokpó tɔn asyá élɔ ɔ́ é ɖi angola sín asyá wiwi ɖo tó nu vɔvɔ ɖo tɛ́ntin bɔ ɖiɖe ɖé ɖo vɔvɔ ɔ́ mɛ bɔ amamú ɖo tó nu,un mɔ asyá to ɖokpó tɔn asyá élɔ ɔ́ é ɖi angola sín asyá wiwi ɖo tó nu vɔvɔ ɖo tɛ́ntin bɔ ɖiɖe ɖé ɖo vɔvɔ ɔ́ mɛ bɔ amamú ɖo tó nu,10
+rel_032795,un mɔ asyá to ɖě è ylɔ́ ɖɔ venezuela ɔ́ tɔn,un mɔ asyá to ɖě è ylɔ́ ɖɔ venezuela ɔ́ tɔn,7
+rel_033047,un mɔ asyátín ɖokpó bɔ é ɖó sinmɛ ɛnɛ ɖokpó nyí vɔvɔ wegɔ́ ɔ́ nyí koklójónɔ atɔngɔ́ ɔ́ nyí amamú bɔ yě wá zé sinmɛ wiwi dó bló ɖi sunví ɖɔhun ɖo vɔvɔ ɔ́ tɛ́ntin,un mɔ asyátín ɖokpó bɔ é ɖó sinmɛ ɛnɛ ɖokpó nyí vɔvɔ wegɔ́ ɔ́ nyí koklójónɔ atɔngɔ́ ɔ́ nyí amamú bɔ yě wá zé sinmɛ wiwi dó bló ɖi sunví ɖɔhun ɖo vɔvɔ ɔ́ tɛ́ntin,8
+rel_033048,un mɔ asyátín ɖokpó ɖo te bɔ é hɛn sinmɛ amamú ɖokpó koklójónɔ kpó vɔvɔ kpó,un mɔ asyátín ɖokpó ɖo te bɔ é hɛn sinmɛ amamú ɖokpó koklójónɔ kpó vɔvɔ kpó,2
+rel_033110,un mɔ atínkwínsínsɛ́n bɔ é sukpɔ́ tawun bɔ súnnu ɖokpó ɖo te bo hɛn atínkwínsínsɛ́n ɖokpó alɔ mɛ,un mɔ atínkwínsínsɛ́n bɔ é sukpɔ́ tawun bɔ súnnu ɖokpó ɖo te bo hɛn atínkwínsínsɛ́n ɖokpó alɔmɛ,23
+rel_033122,un mɔ atínkúnsínsɛ́n ɖo zunkan mɛ bɔ é sukpɔ́ tawun,un mɔ atínkúnsínsɛ́n ɖo zunkan mɛ bɔ é sukpɔ́ tawun,6
+rel_033131,un mɔ atínsínsɛ́n bɔ é sukpɔ́ tawun bó ɖo zunkan mɛ,un mɔ atínsínsɛ́n bɔ é sukpɔ́ tawun bó ɖo zunkan mɛ,4
+rel_033132,un mɔ atínsínsɛ́n bɔ é sukpɔ́ tawun bɔ è to ɖó nǔ jí,un mɔ atínsínsɛ́n bɔ é sukpɔ́ tawun bɔ è to ɖó nǔ jí,8
+rel_033152,un mɔ atínsínsɛ́n ɖo zunkan mɛ bɔ é sukpɔ́ bó lɛ́ kló bo nyɔ́ kpɔ́n,un mɔ atínsínsɛ́n ɖo zunkan mɛ bɔ é sukpɔ́ bó lɛ́ kló bo nyɔ́ kpɔ́n,3
+rel_033222,un mɔ axi ɖaxó ɖokpó bɔ axi ɔ́ jɛ tawun,un mɔ axi ɖaxó ɖokpó bɔ axi ɔ́ jɛ tawun,3
+rel_033279,un mɔ axi jijɛ ɖaxó ɖokpó axi ɔ́ mɛ ɔ́ teví mǎ takín nǔ lɛ́ɛ nǔ lɛ́ɛ sukpɔ́ ɖo axi ɔ́ mɛ tawun,un mɔ axi jijɛ ɖaxó ɖokpó axi ɔ́ mɛ ɔ́ teví mǎ takín nǔ lɛ́ɛ nǔ lɛ́ɛ sukpɔ́ ɖo axi ɔ́ mɛ tawun,11
+rel_033376,un mɔ azɔ̌mɛví lɛ́ɛ bɔ yě sukpɔ́ ta bó ɖo te,un mɔ azɔ̌mɛví lɛ́ɛ bɔ yě sukpɔ́ ta bó ɖo te,4
+rel_033396,un mɔ bɔ mɛɖé lɛ́ɛ ɖo akwɛ́ xá wɛ bɔ ɖě nyí caki wǒ gbe ɖě nyí caki atɔ́ɔ́n bɔ caki we gbe we gɔ́ ná bɔ yě hɛn mǎga ɖó alǎ mɛ,un mɔ bɔ mɛɖé lɛ́ɛ ɖo akwɛ́ xá wɛ bɔ ɖě nyí caki wǒ gbe caki atɔ́ɔ́n bɔ caki we gbe we gɔ́ ná bɔ yě hɛn mǎga ɖó alǎ mɛ,49
+rel_033479,un mɔ bɔ è tɛ́ atínsínsɛ́n sín agban nyɔ̌nu ɖokpó ɖo te ɖo agban kɔn,un mɔ bɔ è tɛ́ atínsínsɛ́n sín agban nyɔ̌nu ɖokpó ɖo te ɖo agban kɔn,2
+rel_033493,un mɔ cukú vǐnɔ ɖokpó ɖo ayǐmlɔ́mlɔ́ bɔ vǐ tɔn lɛ́ɛ ɖo asá tɔn mɛ,un mɔ cukú vǐnɔ ɖokpó ɖo ayǐmlɔ́mlɔ́ bɔ vǐ tɔn lɛ́ɛ ɖo asá tɔn mɛ,1
+rel_033552,un mɔ dotóo lɛ́ɛ bɔ yě hɛn vǐ kpɛví ɖokpó alɔ mɛ,un mɔ dotóo lɛ́ɛ bɔ yě hɛn vǐ kpɛví ɖokpó alɔ mɛ,9
+rel_033613,un mɔ dotɛ́ bɔ è jǎ,un mɔ dotɛ́ bɔ è jǎ,10
+rel_033718,un mɔ gbadé bɔ è mɛ ɖé lɛ́ɛ ɔ́ bó ka jó ɖě lɛ́ɛ dó gbadé mimɛ lɛ́ɛ sukpɔ́ tawun,un mɔ gbadé bɔ è mɛ ɖé lɛ́ɛ ɔ́ bó ka jó ɖě lɛ́ɛ dó gbadé mimɛ lɛ́ɛ sukpɔ́ tawun,14
+rel_033735,un mɔ gbɔ̌ ɖaxó ɖokpó ɖo te ɖo xwé ɖokpó gbe,un mɔ gbɔ̌ ɖaxó ɖokpó ɖo te ɖo xwé ɖokpó gbe,1
+rel_033737,un mɔ gbɛtɔ́ bɔ yě sukpɔ́ yɔkpɔ́vú kpó mɛxó kpó bɔ yě ɖo tɔ nu bó ɖo sin dó wɛ,un mɔ gbɛtɔ́ bɔ yě sukpɔ́ yɔkpɔ́vú kpó mɛxó kpó bɔ yě ɖo tɔ nu bo ɖo sin dó wɛ,65
+rel_033900,un mɔ kpɔnhɛntɔ́ we ɖo agun mɛ bɔ yě sɛ́,un mɔ kpɔnhɛntɔ́ we ɖo agun mɛ bɔ yě sɛ́,6
+rel_033937,un mɔ kwlítɔ́ ɖokpó bɔ é ɖo te gbɛtɔ́ lɛ́ɛ ka sukpɔ́ tawun bó ɖo yě kpɔ́n wɛ,un mɔ kwlítɔ́ ɖokpó bɔ é ɖo te gbɛtɔ́ lɛ́ɛ ka sukpɔ́ tawun bó ɖo yě kpɔ́n wɛ,7
+rel_033993,un mɔ kwlítɔ́ ɖokpó ɖo we ɖú wɛ bɔ mɛ lɛ́ɛ ɖo te bo ɖo nǔ kpɔ́n wɛ,un mɔ kwlítɔ́ ɖokpó ɖo we ɖú wɛ bɔ mɛ lɛ́ɛ ɖo te bo ɖo nǔ kpɔ́n wɛ,2
+rel_034067,un mɔ mɔ̌likún kpódó macaroni galí nyinya azin ɖokpó ɖé jí ɖo gannú ɖokpó mɛ,un mɔ mɔ̌likún kpódó macaroni galí nyinya azin ɖokpó ɖé jí ɖo gannú ɖokpó mɛ,2
+rel_034121,un mɔ mɔ̌to ɖagbe ɖagbe ɖé lɛ́ɛ ɖo te ɖo gǐngán bɔ yě nyɔ́ kpɔ́n tawun,un mɔ mɔ̌to ɖagbe ɖagbe ɖé lɛ́ɛ ɖo te ɖo gǐngán bɔ yě nyɔ́ kpɔ́n tawun,5
+rel_034163,un mɔ mɛ we ɖé lɛ́ɛ jínjɔ́n azinkpo gaga jí bó ɖo aji xo wɛ,un mɔ mɛ we ɖé lɛ́ɛ jínjɔ́n azinkpo gaga jí bó ɖo aji xo wɛ,3
+rel_034184,un mɔ mɛ ɖě nɔ gbéjé courantkan kpɔ́n lɛ́ɛ ɔ́ yě mɛ atɔn bó ɖo gěgé gbéjé kpɔ́n wɛ,un mɔ mɛ ɖě nɔ gbéjé courantkan kpɔ́n lɛ́ɛ ɔ́ yě mɛ atɔn bó ɖo gbéjé kpɔ́n wɛ,18
+rel_034325,un mɔ nyaví súnnuví ɖokpó ɖo ayǐjínjɔ́n ɖo hwǎn jí,un mɔ nyaví súnnuví ɖokpó ɖo ayǐjínjɔ́n ɖo hwǎn jí,4
+rel_034378,un mɔ nyɔ̌nu dotóo ɖokpó ɖo azɔ̌ wá nú adɔgonɔ ɖokpó wɛ,un mɔ nyɔ̌nu dotóo ɖokpó ɖo azɔ̌ wá nú adɔgonɔ ɖokpó wɛ,7
+rel_034386,un mɔ nyɔ̌nu lɛ́ɛ bɔ yě sukpɔ́ tawun bó ɖo we ɖú wɛ,un mɔ nyɔ̌nu lɛ́ɛ bɔ yě sukpɔ́ tawun bó ɖo we ɖú wɛ,2
+rel_034401,un mɔ nyɔ̌nu nǔkplɔ́nmɛtɔ́ ɖokpó ɖo te bo ɖo nǔ kplɔ́n azɔ̌mɛví lɛ́ɛ wɛ,un mɔ nyɔ̌nu nǔkplɔ́nmɛtɔ́ ɖokpó ɖo te bo ɖo nǔ kplɔ́n azɔ̌mɛví lɛ́ɛ wɛ,8
+rel_034430,un mɔ nyɔ̌nu we ɖo te ɖo adoxɔsá bɔ mɛ ɖokpó ɖo nǔ ɖa wɛ,un mɔ nyɔ̌nu we ɖo te ɖo adoxɔsá bɔ mɛ ɖokpó ɖo nǔ ɖa wɛ,5
+rel_034494,un mɔ nyɔ̌nu ɖokpó hɛn asán dó alɔmɛ,un mɔ nyɔ̌nu ɖokpó hɛn asán dó alɔmɛ,4
+rel_034559,un mɔ nyɔ̌nuví ɖokpó hɛn avɔ ɖagbe ɖagbe ɖó ta bo ɖo sisa wɛ ɖo aximɛ,un mɔ nyɔ̌nuví ɖokpó hɛn avɔ ɖagbe ɖagbe ɖó ta bo ɖo sisa wɛ ɖo aximɛ,4
+rel_034691,un mɔ nǔtɔtɔ́ súnnu ɖokpó ɖo jlɛ̌ yí nú súnnu ɖokpó wɛ,un mɔ nǔtɔtɔ́ súnnu ɖokpó ɖo jlɛ̌ yí nú súnnu ɖokpó wɛ,2
+rel_034768,un mɔ só ɖaxó ɖokpó bɔ sin ɖo gigo sín só ɔ́ jí wɛ,un mɔ só ɖaxó ɖokpó bɔ sin ɖo gigo sín só ɔ́ jí wɛ,3
+rel_034770,un mɔ sókan ɖaxó ɖokpó bó mɔ tɔ ɖaxó ɖokpó bɔ atín lɛ́ɛ sukpɔ́ tawun bɔ sin nɔ sa sín só ɔ́ jí wá tɔdo ɔ́ mɛ,un mɔ sókan ɖaxó ɖokpó bó mɔ tɔ ɖaxó ɖokpó bɔ atín lɛ́ɛ sukpɔ́ tawun bɔ sin nɔ sa sín só ɔ́ jí wá tɔdo ɔ́ mɛ,1
+rel_034828,un mɔ súnnu ɖakpatɔ́ ɖokpó bɔ é ɖo ɖa kpa nú súnnu ɖokpó wɛ,un mɔ súnnu ɖakpatɔ́ ɖokpó bɔ é ɖo ɖa kpa nú súnnu ɖokpó wɛ,1
+rel_034855,un mɔ súnnu ɖokpó ɖo ayǐjínjɔ́n bó hɛn kwɛ́ alɔmɛ bɔ atínsínsɛ́n ɖo nukɔn tɔn,un mɔ súnnu ɖokpó ɖo ayǐjínjɔ́n bó hɛn kwɛ́ alɔmɛ bɔ atínsínsɛ́n ɖo nukɔn tɔn,3
+rel_034858,un mɔ súnnu ɖokpó ɖo te bo hɛn alǒkanmaɖósí alɔ mɛ nyɔ̌nu ɖokpó ɖo ayǐjínjɔ́n ɖo nukɔn tɔn,un mɔ súnnu ɖokpó ɖo te bo hɛn alǒkanmaɖósí alɔ mɛ nyɔ̌nu ɖokpó ɖo ayǐjínjɔ́n ɖo nukɔn tɔn,7
+rel_034862,un mɔ súnnu ɖokpó ɖo tɔ mɛ bɔ é hɛn ɖɔ we ɖó alɔmɛ,un mɔ súnnu ɖokpó ɖo tɔ mɛ bɔ é hɛn ɖɔ we ɖó alɔmɛ,4
+rel_034920,un mɔ tomɛnu ɖé lɛ́ɛ ɖo yɛhwe xa wɛ ɖo amǐsa xɔ yětɔn mɛ,un mɔ tomɛnu ɖé lɛ́ɛ ɖo yɛhwe xa wɛ ɖo amǐsa xɔ yětɔn mɛ,2
+rel_034950,un mɔ vodúnsí wɔ̌búwɔ́bú ɖé lɛ́ɛ ɔ́ bɔ yě ɖo we ɖú wɛ yě ɖo fí bó ɖo we ɖú wɛ nǔxótɔ́ lɛ́ɛ ka ɖo vo nukpɔ́ntɔ́ lɛ́ɛ lɔ ɔ́ ka ɖo kpɔ́,un mɔ vodúnsí wɔ̌búwɔ́bú ɖé lɛ́ɛ ɔ́ bɔ yě ɖo we ɖú wɛ yě ɖo fí bó ɖo we ɖú wɛ nǔxótɔ́ lɛ́ɛ ka ɖo vo nukpɔ́ntɔ́ lɛ́ɛ lɔ ɔ́ ka ɖo kpɔ́,85
+rel_035115,un mɔ xwé wěwé ɖagbe ɖagbe ɖokpó bɔ xwé ɔ́ nyɔ́ kpɔ́n tawun,un mɔ xwé wěwé ɖagbe ɖagbe ɖokpó bɔ xwé ɔ́ nyɔ́ kpɔ́n tawun,1
+rel_035245,un mɔ xɔ ɖagbe ɖagbe ɖokpó mɛ bɔ súnnu atɔn ɖo te bɔ folówa ɖo xɔ ɔ́ mɛ,un mɔ xɔ ɖagbe ɖagbe ɖokpó mɛ bɔ súnnu atɔn ɖo te bɔ folówa ɖo xɔ ɔ́ mɛ,2
+rel_035259,un mɔ xɔ ɖagbe ɖagbe ɖokpó mɛ bɔ è tɛ́ távo kpódó azinkpo kpó bɔ akánma ɖo xɔ ɔ́ mɛ xɔ ɔ́ mɛ nyɔ́ kpɔ́n tawun,un mɔ xɔ ɖagbe ɖagbe ɖokpó mɛ bɔ è tɛ́ távo kpódó azinkpo kpó bɔ akánma ɖo xɔ ɔ́ mɛ xɔ ɔ́ mɛ nyɔ́ kpɔ́n tawun,6
+rel_035274,un mɔ xɔ ɖagbe ɖokpó mɛ bɔ xɔ ɔ́ mɛ nyɔ́ kpɔ́n tawun bɔ folówa ɖokpó ɖo xɔ ɔ́ mɛ zogbɛ́n ɖo títá,un mɔ xɔ ɖagbe ɖokpó mɛ bɔ xɔ ɔ́ mɛ nyɔ́ kpɔ́n tawun bɔ folówa ɖokpó ɖo xɔ ɔ́ mɛ zogbɛ́n ɖo títá,2
+rel_035277,un mɔ xɔ ɖagbe ɖokpó sín nukɔn bɔ è tɛ́ távo kpódó azinkpo kpó bɔ zogbɛ́n ɖo títá,un mɔ xɔ ɖagbe ɖokpó sín nukɔn bɔ è tɛ́ távo kpódó azinkpo kpó bɔ zogbɛ́n ɖo títá,3
+rel_035333,un mɔ xɔ ɖokpó mɛ bɔ súnnu mɔ̌toblótɔ́ ɖokpó ɖo te bo ɖo mɔ̌to ɖokpó bló ɖó wɛ,un mɔ xɔ ɖokpó mɛ bɔ súnnu mɔ̌toblótɔ́ ɖokpó ɖo te bo ɖo mɔ̌to ɖokpó bló ɖó wɛ,4
+rel_035419,un mɔ yɔkpɔ́vú ayizɛ́n ɖé lɛ́ɛ bɔ yě ɖo ayihún da ɖo sin mɛ bɔ mɛ we ɖo te bo ɖo kɔ́mɛ,un mɔ yɔkpɔ́vú ayizɛ́n ɖé lɛ́ɛ bɔ yě ɖo ayihún da ɖo sin mɛ bɔ mɛ we ɖo te bo ɖo kɔ́mɛ,43
+rel_035764,un nya kɛ́n caki we nu ɖo alǒkanmaɖósíké yǎyá tɛ́nnɛ kanwe tántɔn kanɖé afɔtɔn gban nukún we afɔtɔn nukún atɔn jí,un nya kɛ́n caki we nu ɖo alǒkanmaɖósíké yǎyá tɛ́nnɛ kanwe tántɔn kanɖé afɔtɔn gbannukúnwe afɔtɔn nukún atɔn jí,20
+rel_035902,un nɔ bló vɔ̌gbɔ́njí ce lɛ́ɛ ɖo gbadanu bɛ́sín gan tɛ́nwe mɛ,un nɔ bló vɔ̌gbɔ́njí ce lɛ́ɛ ɖo gbadanu bɛ́sín gan tɛ́nwe mɛ,6
+rel_037032,un nɔ ɖi sa gbadanu lɛ́ɛ bǐ ɖo gan ayizɛ́n gblamɛ mɔ̌ lɛ́ɛ,un nɔ ɖi sa gbadanu lɛ́ɛ bǐ ɖo gan ayizɛ́n gblamɛ mɔ̌ lɛ́ɛ,8
+rel_037334,un sɔ́ tunwun nǔ tí nǎ blǒ nú mawusi bɔ e ná nɔ bɛ́ ɔ́ ǎ mawu é ba ná se xó ce ǎ,un sɔ́ tunwun é ná bló nú mawusi bɔ e ná bɛ́ ɔ́ mawu é ba ná se xó ce ǎ,43
+rel_037493,un wlán nǔ sɛ́ dó we ɖo sɔ e wáyi é un ka se bɔ a yí gbe nú mì ǎ un mɔ gbeyíyí towe ɖěbǔ ǎ káká wá din,un wlán nǔ sɛ́ dó we ɖo sɔ e wáyi é un ka se bɔ a yí gbe nú mì ǎ un mɔ gbeyíyí towe ɖěbǔ ǎ káká wá din,10
+rel_037806,un yí wǎn nú nɔví cé lɛ́ɛ ɖó yě ba nɔ mǐtɔn kpó ɔ́ yě nɔ́ ya avǐ gbeɖé ǎ,un yí wǎn nú nɔví cé lɛ́ɛ ɖó yě ba nɔ mǐtɔn kpó ɔ́ yě nɔ́ ya avǐ gbeɖé ǎ,6
+rel_037952,un ɖo glasière mɔ ɖó nǔ ɖokpó jí,un ɖo glasière mɔ ɖo nǔ ɖokpó jí,11
+rel_038387,un ɖó ná kplɔ́n mimɛ jí nínɔ asi ce kpó vǐ ce lɛ́ɛ kpó bó ná nɔ́ nɔ ɖo xɔ ce mɛ,un ɖó ná kplɔ́n mimɛ jí nínɔ asi ce kpó vǐ ce lɛ́ɛ kpó bó ná nɔ́ nɔ ɖo xɔ ce mɛ,5
+rel_038978,vǐ ce ɖo jɔhɔn sinsin ɖaxó ɖé mɛ ɖo hwenu e é xo balon ɖo jǐ mɛ gúdo ɖo axɔ́súzángbe hwelɛ́kɔ,vǐ ce ɖo jɔhɔn sinsin ɖaxó ɖé mɛ ɖo hwenu e é xo balon ɖo jǐ mɛ gúdo ɖo axɔ́súzángbe hwelɛ́kɔ ɛ,44
+rel_039077,vǐ kpɛví lɛ́ɛ ná bɛ́ azɔ̌mɛ ɔ́ é nyɔ́ nú mǐ ní xɔ alǎ e nɔ cí glacière ɖɔhun lɛ́ɛ bo nɔ bló nǔɖuɖu ɖé mɛ nú yě,vǐ kpɛví lɛ́ɛ ná bɛ́ azɔ̌mɛ ɔ́ é nyɔ́ nú mǐ ní xɔ alǎ e nɔ cí glacière ɖɔhun lɛ́ɛ bo nɔ bló nǔɖuɖu ɖé mɛ nú yě,3
+rel_039087,vǐ kpɛví wɛ è nɔ dɔ́ amlɔ heures cóbɔ vingt deux heures nɔ xo,vǐ kpɛví wɛ è nɔ dɔ́ amlɔ heures cóbɔ vingt deux heures nɔ xo,8
+rel_039098,vǐ kpɛví lɛ́ɛ ɖo ayihún da wɛ ɖo kɔ́xo ɔ́ ta káká bɔ zǎn wá ɖo nǎ kú wɛ,vǐ kpɛví lɛ́ɛ ɖo ayihún da wɛ ɖo kɔ́xo ɔ́ ta káká bɔ zǎn wá ɖo nǎ kú wɛ,5
+rel_039524,fí ɔ́ yě kó bló fó a ɖi ɖɔ nú we ɖɔ mǐ ná yi mǐ na gosín xwé ɔ́ gbe minute,fí ɔ́ yě kó bló fó a ɖiɖɔ ní ɖɔ mǐ ná yi mǐ ná gosín xwé ɔ́ gbe quinze minute,66
+rel_039837,vǐ élɔ yí dun sin kpódó nyibú tɔn kpó bó ɖo xwíxwá nú nɔ tɔn wɛ,vǐ élɔ yí dun sin kpódó nyibú tɔn kpó bó ɖo xwíxwá nú nɔ tɔn wɛ,2
+rel_039911,vǐ ɔ́ nɔ́ bló sáki tɔn ɖó gbadanu cóbɔ ayǐ hlɔ́nhlɔ́n bɔ é nɔ́ yi azɔ̌mɛ ná,vǐ ɔ́ nɔ́ bló sáki tɔn ɖó gbadanu cóbɔ ayǐ ɔ́ hɔ́n bɔ é nɔ́ yi azɔ̌mɛ ná,54
+rel_040639,xoxónɔ lɛ́ɛ ɖó ná nɔ́ yi dotóxwé bó ná nɔ́ da adɔgo hwɛhwɛ hwɛhwɛ hwenu ɖě yě ɖo xo ɔ́,xoxónɔ lɛ́ɛ ɖó ná nɔ́ yi dotóxwé bó ná nɔ́ da adɔgo hwɛhwɛ hwɛhwɛ hwenu ɖě yě ɖo xo ɔ́,11
+rel_040855,xwlɛkpatɔ́ mǐtɔn ɔ́ ganxixo ɖokpó ɖokpó atɔn wɛ é zé ɖó te cóbó kpa armoire nú mǐ mɛ,xwlɛkpatɔ́ mǐtɔn ɔ́ ganxixo ɖokpó ɖokpó atɔn wɛ é zé ɖó te cóbó kpa armoire nú mǐ mɛ,2
+rel_040880,xwlɛkpatɔ́ ɖǒ su bo jlɛ́ xwlɛ ɔ́ ganjí lo ɔ́ azɔ̌ towe ná jɛ acɔ́ bɔ mɛ bǐ ná kpa susu nú we,xwlɛkpatɔ́ ɖǒ su bo jlɛ́ xwlɛ ɔ́ ganjí lo ɔ́ azɔ̌ towe ná jɛ acɔ́ bɔ mɛ bǐ ná kpa susu nú we,26
+rel_041000,xwé élɔ ɔ́ é ɖi xwé e kpo nyɔ̌xo kpɛɖé ɔ́ có ɔ́ é nyɔ́ ɖɛkpɛ bɔ sinmɛ vɔvɔ sinmɛ koklójó é ɖo xwé ɔ́ wú,xwé élɔ́ ɔ́ é ɖi xwé e kpo nyɔ̌xo kpɛɖé ɔ́ có ɔ́ é nyɔ́ ɖɛkpɛ bɔ sinmɛ vɔvɔ sinmɛ koklójó é ɖo xwé ɔ́ wú,19
+rel_041852,xɔ́ntɔn mǐtɔn sín nɔ ɖo kúkú wɛ ɔ́ é ɖo xwe wǒ bló wɛ ɖo égbé zán jí,xɔ́ntɔn mǐtɔn sín nɔ ɖo kúkú wɛ ɔ́ é ɖo xwe wǒ bló wɛ ɖo égbe zán jí,21
+rel_041872,xɛsinɔ wɛ nú mì mǐ ní nɔ fí bó lɛ tɔ mǐtɔn ɖó tɔ ɔ́ yi do ɖo nukɔn dɔ̌n,xɛsinɔ wɛ nú mì mǐ ní nɔ fí bó lɛ tɔ mǐtɔn ɖó tɔ ɔ́ yi do ɖo nukɔn dɔ̌n,3
+rel_042043,yovózɛn ɖagbe ɖagbe un mɔ kwɛ́ din ɔ́ un ma ná xɔ bo fyɔ́n nú vǐ lɛ́ɛ bɔ yě ná nu a,yovózɛn ɖagbe ɖagbe un mɔ kwɛ́ din ɔ́ un ma ná xɔ bo fyɔ́n nú vǐ lɛ́ɛ bɔ yě ná nu a,23
+rel_042321,yě tɛ́ távo bɔ tɛnmɛ ɔ́ nyɔ́ kpɔ́n tawun anyí má ba cɛ́nji kpɛɖé bónú má kplá vǐ lɛ́ɛ kpó papa kpó bónú mǐ ni wáyi jínjɔ́n fínɛ́ bó vo bo ɖu gbɛ zaan a,yě tɛ́ távo bɔ tɛnmɛ ɔ́ nyɔ́ kpɔ́n tawun anyí má ba cɛ́nji kpɛɖé bónú má kplá vǐ lɛ́ɛ kpó papa kpó bónú mǐ ni wáyi jínjɔ́n fínɛ́ bó vo bo ɖu gbɛ zan,43
+rel_042602,yɔkpɔ́ wa ɖɔ kpɔ́n jɛ kpé mɛ ganjí a takín ɔ́ é sukpɔ́ dín a cé tɔ́ towe nɔ ba bónú nǔɖuɖu ní vɛ́ takín ǎ mɛ éé nɛ́ lě un nɔ bló gbɔn ɔ́ é mɔ a ɖe nɛ́,yɔkpɔ́ wa ɖɔ kpɔ́n jɛ kpé mɛ ganjí a takín ɔ́ é sukpɔ́ dín a cé tɔ́ towe nɔ ba bónú nǔɖuɖu ní vɛ́ takín ǎ mɛ éé nɛ́ lě un nɔ bló gbɔn ɔ́ é mɔ a ɖe nɛ́,18
+rel_042618,yɔkpɔ́ un jló ná yí caki atɔ́ɔ́n amɔ̌ a nǎ yí nú mì ɖo alǒkanmaɖósí élɔ jí zéro un zéro neuf quatre vingt quatre vingt huit quatre vingt onze,yɔkpɔ́ un jló ná yí caki atɔ́ɔ́n amɔ̌ a nǎ yí nú mì ɖo alǒkanmaɖósí élɔ jí zéro un zéro neuf quatre vingt quatre vingt huit quatrevingt onze,19
+rel_043596,yɛ ɖěbǔ ɖo nǔ élɔ mɛ ǎ,yɛ ɖěbǔ ɖo nǔ élɔ mɛ ǎ,2
+rel_043685,zinkpo élɔ ɔ́ zinkpo ɖagbe wɛ bɔ è nɔ zé ɖó xɔmɛ é nɔ́ nyɔ́ jínjɔ́n mɛ tawun é nɔ́ bɔbɔ dín é jɛ xá bɔ nyɛ e ɖo fí ɔ́ un ɖó ná ɖó ɖo xɔmɛ,zinkpo élɔ ɔ́ zinkpo ɖagbe wɛ bɔ è nɔ zé ɖó xɔmɛ é nɔ́ nyɔ́ jínjɔ́n mɛ tawun é nɔ́ bɔbɔ dín é jɛ xá bɔ nyɛ e ɖo fí ɔ́ un ɖo ná ɖó ɖo xɔmɛ,25
+rel_044069,zǎnzǎn fuu ɔ́ bus ɔ́ gɔ́ kpódó yě mɛ ɖě ɖě é jló ná yi aximɛ lɛ́ɛ kpó,zǎnzǎn fuu ɔ́ bus ɔ́ gɔ́ kpódó yě mɛ ɖě ɖě é jló ná yi aximɛ lɛ́ɛ kpó,23
+rel_044162,zǎnzǎn nǔɖuɖu ɔ́ nɔ ce nɔ ɖa tɛgbɛ ɖo gan tɛ́nwe mɛ nɔ ce nɔ ɖa zǎnzǎn núɖúɖu zǎnzǎn tɛgbɛ ɖo gan tɛ́nwe mɛ nɔ ce nɔ ɖa zǎnzǎn nǔɖuɖu ɔ́ tɛgbɛ gan tɛ́nwe,zǎnzǎn nǔɖuɖu ɔ́ nɔ ce nɔ ɖa tɛgbɛ ɖo gan tɛ́nwe mɛ nɔ ce nɔ ɖa zǎnzǎn nǔɖuɖu ɔ́ zǎnzǎn tɛgbɛ ɖo gan tɛ́nwe mɛ nɔ ce nɔ ɖa zǎnzǎn nǔɖuɖu ɔ́ tɛgbɛ gan tɛn,95
+rel_044492,è nɔ da ayihún ɖo alijí ǎ mi gosín alijí mi se a mi mɔ a mi ná gblé wǔ,è nɔ da ayihún ɖo alijí ǎ mi gosín alijí mi se a mɔ mi ná gblé wǔ,26
+rel_044578,è tɔ́n kpó mɔ̌to gaga lɛ́ɛ kpó ɔ́ é nɔ́ kpɔ́n te hú è dǒ mɔ̌to kpɛví kpɛví lɛ́ɛ ɖo toxo ɔ́ mɛ,è tɔ́n kpó mɔ̌to gaga lɛ́ɛ kpó ɔ́ é nɔ́ kpɔ́n te hú è dǒ mɔ̌to kpɛví kpɛví lɛ́ɛ ɖo toxo ɔ́ mɛ,6
+rel_044998,é jló mì nú nyɛ ɖésú ná mɛ gbadéfɛ́ bó ná sa,é jló mì nú nyɛ ɖésú ná mɛ gbadéfɛ́ bó ná sá,2
+rel_045120,é ká kpé nukún dó azɔ̌ wú mɛ kpɔ́nwun kpán é dín ǎ mawu é blá wǔ,é ká kpé nukún dó azɔ̌ wú mɛ kpɔ́nwun kpán é dín ǎ mawu é blá wǔ,64
+rel_045179,é má nyí vodún days sín nǔwiwa tɛnmɛ ɖíe a cé,é má nyí vodún sín nǔwiwa tɛnmɛ ɖíe a cé,20
+rel_045194,é ná cɛ nú we nú nǔ e a sɛ́ dó mì ɔ́ un zɔ́n bɔ un ko nǔ kpɛɖé,é ná cɛ nú we nú nǔ e a sɛ́ dó mì ɔ́ un zɔ́n bɔ un ko nǔ kpɛɖé,9
+rel_045328,gbɛtɔ́ sukpɔ́ égbé tawun bɔ yě ɖo we ɖú wɛ glɛdɛ̌ lɛ́ɛ ɖo we ɖú wɛ bɔ mɛ lɛ́ɛ zé alǒkanmaɖósí yětɔn lɛ́ɛ bó ɖo yɛ tɔn yí wɛ dé mɛ,gbɛtɔ́ sukpɔ́ égbé tawun bɔ yě ɖo we ɖú wɛ glɛdɛ̌ lɛ́ɛ ɖo we ɖú wɛ bɔ mɛ lɛ́ɛ zé alǒkanmaɖósí yětɔn lɛ́ɛ bó ɖo yɛ tɔn yí wɛ dé mɛ,19
+rel_045343,é nyɔ́ nú dadá ce ǎ bɔ mǐ wá dotóxwé sín asá tɔn ɖíe é ɖo dotoxwé mlɔmlɔ́,é nyɔ́ nú dadá ce ǎ bɔ mǐ wá dotóxwé sín asá tɔn ɖíe é ɖo dotóxwé mlɔmlɔ́,69
+rel_045363,é nyɔ́ nú we ɖɔ mǐ ní sɛ́ yi zɔ kpɛɖé a ɖó un ɖó titomɛ ɖé ɖo nukúnxwédo gǔdo tɔn ɔ́ mɛ,é nyɔ́ nú we ɖɔ mǐ ní sɛ́ yi zɔ kpɛɖé a ɖó un ɖó titomɛ ɖé ɖo nukúnxwédo gǔdo tɔn ɔ́ mɛ,5
+rel_045399,un yí gbe nú un yí wǎn nú xó ɖě a ɖɔ ɔ́ bó yí gbe nú xógbe towe,un yí gbe nú un yí wǎn nú xó ɖě a ɖɔ ɔ́ bó yí gbe nú xógbe towe,15
+rel_045606,é nɔ́ wa ɖagbe nú mɛ nú è gbɔjɛ́ ɖo mǎgatín sá gbadanu hwelɛ́kɔ,é nɔ́ wa ɖagbe nú mɛ nú è gbɔjɛ́ ɖo mǎgatín sá gbadanu hwelɛ́kɔ,5
+rel_045769,é vɛ́ nú mì tawun bɔ nǔ ɔ́ ɖo gbigbɔ wɛ ganjí ǎ é ná gbɔ́ dó ɖagbe jí káká hɛn yi sɛgbla élɔ sín fífónu ɔ́ nǎ wa kpɔ́n we,é vɛ́ nú mì tawun bɔ nǔ ɔ́ ɖo gbigbɔ wɛ ganjí ǎ é ná gbɔ́ dó ɖagbe jí káká hɛn yi sɛgbla élɔ sín fífónu ɔ́ nǎ wa kpɔ́n we,12
+rel_045972,é ɖo tají bɔ é ná dó amasin lɛ́ɛ nukún jí gbadanu lɛ́ɛ tɛgbɛ ɖo gan tántɔn mɛ,é ɖo tají bɔ é ná dó amasin lɛ́ɛ nukún jí gbadanu lɛ́ɛ tɛgbɛ ɖo gan tántɔn mɛ,3
+rel_045984,é ɖo tají ɖɔ è nǐ nɔ dó atínkɛn nukún jí ɖo gan tántɔn mɛ gbadanu tɔn lɛ́ɛ bǐ,é ɖo tají ɖɔ è nǐ nɔ dó atínkɛn nukún jí ɖo gan tántɔn mɛ gbadanu tɔn lɛ́ɛ bǐ,11
+rel_046084,ée amiví gosín tɔkpá ximɛ ɔ́ wǔtú tɔ́n hunzo,ée amiví gosín tɔkpá ximɛ ɔ́ wǔtú tɔn hunzo,6
+rel_046152,é yi gletoxo mɛ ɖo azǎn ná ɖíe ɔ́ nyɔ̌nu lɛ́ɛ yě nɔ́ fɔ́n zǎn bó nɔ́ yí sín nú asú yětɔn lɛ́ɛ bónú yě ní ɖó lǎ bo wá yi gle mɛ,é yi gletoxo mɛ ɖo azǎn ná ɖíe ɔ́ nyɔ̌nu lɛ́ɛ yě nɔ́ fɔ́n zǎn bó nɔ́ yí sín nú asú yětɔn lɛ́ɛ bónú yě ní ɖó lǎ bo wá yi gle mɛ,54
+rel_046186,mɛ é ɔ́ é ɖo xwe ko bló wɛ bɔ yě gbá azɔ̌mɛxwé ɔ́,mɛ é ɔ́ é ɖo xwe ko bló wɛ bɔ yě gbǎ azɔ̌mɛxwé ɔ́,41
+rel_046477,élɔ ɔ́ logozo wɛ bɔ é nyɔ́ ɖɛkpɛ tawun bó ka ɖo yiyi wɛ,élɔ ɔ́ logozo wɛ bɔ é nyɔ́ ɖɛkpɛ tawun bó ka ɖo yiyi wɛ,3
+rel_046645,ényí kwɛ́ jɛ así ce ɔ́ fí wɛ un nɔ wá yí jɔhɔn ɖe nyɛ kpódó asi ce kpó bɔ mǐ nɔ́ lɛ tɔ,ényí kwɛ́ jɛ así ce ɔ́ fí wɛ un nɔ wá yí jɔhɔn ɖe nyɛ kpódó asi ce kpó bɔ mǐ nɔ́ lɛ tɔ,33
+rel_046668,ényí mɛ̌si ɖo nǔ kplɔ́n mɛ wɛ ɔ́ yě ɖo ná tɛ́ tó bo ná se é wɛ nɔví mǐtɔn ɛnɛ élɔ lɛ́ɛ ɔ́ yě ɖo tó ɖíɖó mɛ bo ɖo nǔ lɛ́ɛ bǐ se wɛ linsin linsin,ényí mɛ̌si ɖo nǔ kplɔ́n mɛ wɛ ɔ́ yě ɖo ná tɛ́ tó bo ná se é wɛ nɔví mǐtɔn ɛnɛ élɔ lɛ́ɛ ɔ́ yě ɖo tó ɖíɖó mɛ bo ɖo nǔ lɛ́ɛ bǐ se wɛ linsin linsin,7
+rel_046882,é bló mì ɖo fí mi yá wǔ blo mǐ nɔ te kpɔ́n mi ɖo kɔ́xo mi se a mi ɖó nǔ ko wɛ nɛ́ nǔtɛ́ xó ɖɔ wɛ mi ɖe,e bló mi ɖo fí mi yá wǔ blo mǐ nɔ te kpɔ́n mi ɖo kɔ́xo mi se a mi ɖó nǔ ko wɛ nɛ́ nǔtɛ́ xó ɖɔ wɛ mi e,97
+rel_047083,étɛ́ wɛ nyɔ̌nu e ɖo adɔgo lɛ́ɛ ká ná nɔ́ ɖu,étɛ́ wɛ nyɔ̌nu e ɖo adɔgo lɛ́ɛ ká ná nɔ́ ɖu,4
+rel_047283,ɖadónu mǐtɔn lɛ́ɛ nɔ́ ná vǐví nǔɖuɖu to mǐtɔn mɛ tɔn ée mǐ nɔ ɖa lɛ́ɛ,ɖadónu mǐtɔn lɛ́ɛ nɔ́ ná vǐví nǔɖuɖu to mǐtɔn mɛ tɔn ée mǐ nɔ́ ɖa lɛ́ɛ,21
+rel_047414,ɖiɖe élɔ xlɛ́ hannutɛnɖaxóɖéè jlǎ ɖó tawun bɔ é nyɔ́ kpɔ́n,ɖiɖe élɔ xlɛ́ hannutɛnɖaxóɖéè jlǎ ɖó tawun bɔ é nyɔ́ kpɔ́n,73
+rel_047613,ɖiɖe élɔ xlɛ́ lanmɛnánɔganjízɔ́watɔ́ we ɖé lɛ́ɛ bɔ yě ɖo azɔ̌ wa nú azinzɔnnɔ ɖé wɛ,ɖiɖe élɔ xlɛ́ lanmɛnánɔganjízɔ́watɔ́ we ɖé lɛ́ɛ bɔ yě ɖo azɔ̌ wa nú azinzɔnnɔ ɖé wɛ,4
+rel_048313,ɖo photo élɔ jí ɔ́ mǐ mɔ yɔkpɔ́vú lɛ́ɛ bɔ yě ɖo ayihún da wɛ,ɖo photo élɔ jí ɔ́ mǐ mɔ yɔkpɔ́vú lɛ́ɛ bɔ yě ɖo ayihún da wɛ,38
+rel_048319,ɖo photo élɔ jí ɔ́ mǐ mɔ nyɔ̌nu sín alɔ kpó alɔganví we kpan é dó alɔ sáki tɔn jí bó hɛn sáki ɔ́,ɖo photo élɔ jí ɔ́ mǐ mɔ nyɔ̌nu sín alɔ kpó alɔganví we kpan é dó alɔ sáki tɔn jí bó hɛn sáki ɔ́,11
+rel_048326,ɔ́ jí ɔ́ mǐ mɔ nǔɖuɖu tɛnmɛ tɛnmɛ kpán ahan kpó kpó cíví kpó ɖo távo jí,ɔ́ jí ɔ́ mǐ mɔ nǔɖuɖu tɛnmɛ tɛnmɛ kpán ahan kpó kpán cíví kpán ɖo távo jí,69
+rel_048339,photo élɔ jí ɔ́ mǐ mɔ nǔ e è nɔ ylɔ́ ɖɔ xu ɔ́ kpán nǔsúnnú kpán lan kpó ɖo nǔsúnnú ɔ́ mɛ bɔ nɛnúwi lɛ́ɛ ɖo akpá tɔn ɔ́,photo élɔ jí ɔ́ mǐ mɔ nǔ e è nɔ ylɔ́ ɖɔ xu ɔ́ kpán nǔsúnnú kpán lan kpó ɖo nǔsúnnú ɔ́ mɛ bɔ nɛnúwi lɛ́ɛ ɖo akpá tɔn ɔ́,75
+rel_048428,ɖo azǎn éé nyí xwezán lɛ́ɛ jí ɔ́ cɔ́fu lɛ́ɛ nɔ́ yá wǔ sú hɔn yětɔn lɛ́ɛ,ɖo azǎn éé nyí xwezán lɛ́ɛ jí ɔ́ cɔ́fu lɛ́ɛ nɔ́ yá wǔ sú hɔn yětɔn lɛ́ɛ,7
+rel_048452,ɖo fínɛ́ un mɔ ɖɔ azɔ̌xwé ɖaxó mtn tɔn wɛ lobɔ mɛ lɛ́ɛ wá azɔ̌xwé ɔ́,ɖo fínɛ́ un mɔ ɖɔ azɔ̌xwé ɖaxó mtn tɔn wɛ lobɔ mɛ lɛ́ɛ wá azɔ̌xwé ɔ́,6
+rel_048494,ɖo fí énɛ ɔ́ un ɖo ɖiɖe to ɖokpó tɔn mɔ wɛ lobɔ é ɖó nukúnmɛ vɔvɔ bɔ wěwé wá ɖo tɛ́ntín tɔn,ɖo fí énɛ ɔ́ un ɖo ɖiɖe to ɖokpó tɔn mɔ wɛ lobɔ é ɖó nukúnmɛ vɔvɔ bɔ wěwé wá ɖo tɛ́ntín tɔn,8
+rel_048516,ɖo fí ɔ́ axi ɖé mɛ wɛ bɔ mɛ tɛnmɛ tɛnmɛ lɛ́ɛ ɖo nǔ sá wɛ nǎwe tɛnmɛ tɛnmɛ lɛ́ɛ ɖo nǔ xɔ wɛ,ɖo fí ɔ́ axi ɖé mɛ wɛ bɔ mɛ tɛnmɛ tɛnmɛ lɛ́ɛ ɖo nǔ sá wɛ nǎwe tɛnmɛ tɛnmɛ lɛ́ɛ ɖo nǔ xɔ wɛ,22
+rel_048558,ɖo fínɛ́ ɔ́ un mɔ agǔn ɖo gannú mɛ kpódó nǔsúnnú kpó amɔ̌ ɖésú ɖésú ɔ́ kpó,ɖo fínɛ́ ɔ́ un mɔ agǔn ɖo gannú mɛ kpódó nǔsúnnú kpó amɔ̌ ɖésú ɖésú ɔ́ kpó,44
+rel_048564,fínɛ́ ɔ́ ɖo te e mɛ è nɔ yí kpɔ́n kpinkpɛn mɛtɔn ɖé wɛ,fínɛ́ ɔ́ ɖo te é mɛ è nɔ yi kpɔ́n kpinkpɛn mɛtɔn ɖé wɛ,106
+rel_048566,ɖo fínɛ́ un mɔ vǐ kpɛví lɛ́ɛ lobɔ yě ɖo ayihún da wɛ nǔ ɖě jí è nɔ jínjɔ́n bɔ è nɔ sísɛ́ mɛ bɔ è nɔ yi gbɛ ɖuɖu é,ɖo fínɛ́ un mɔ vǐ kpɛví lɛ́ɛ lobɔ yě ɖo ayihún da wɛ nǔ ɖě jí è nɔ jínjɔ́n bɔ è nɔ sísɛ́ mɛ bɔ è nɔ yi gbɛ ɖuɖu,48
+rel_048574,ɖo fínɛ́ ɔ́ un ɖo ɖiɖe to ɖokpó tɔn mɔ wɛ lobɔ é ɖó nukúnmɛ ɛnɛ vɔvɔ amamú wěwé kpódó wiwi kpó,ɖo fínɛ́ ɔ́ un ɖo ɖiɖe to ɖokpó tɔn mɔ wɛ lobɔ é ɖó nukúnmɛ ɛnɛ vɔvɔ amamú wěwé kpódó wiwi kpó,4
+rel_048577,ɖo fínɛ́ ɔ́ mǐ ɖo drapeau toxo e amérique tɔn mɔ wɛ,ɖo fínɛ́ ɔ́ mǐ ɖo drapeau toxo e amérique tɔn mɔ wɛ,57
+rel_048585,ɖo fínɛ́ ɔ́ un mɔ gbɛɖutɛn ɖaxó ɖé kpódó gbɔjɛxwé ɖaxó ɖé kpó lobɔ è gbǎ bɔ é nyɔ́ kpɔ́n tawun bó nɔ́ kɛn,ɖo fínɛ ɔ́ un mɔ gbɛɖutɛn ɖaxó ɖé kpódó gbɔjɛxwé ɖaxó ɖé kpó lobɔ è gbǎ bɔ é nyɔ́ kpɔ́n tawun bo nɔ kɛn,25
+rel_048620,ɖo fínɛ́ un mɔ súnnu we sín afɔ kpó alɔ kpó bɔ yě hɛn ajikwín bó ɖo ajǐ xo wɛ,ɖo fínɛ́ un mɔ súnnu we sín afɔ kpó alɔ kpó bɔ yě hɛn ajikwín bó ɖo ajǐ xo wɛ,18
+rel_048625,ɖo fínɛ́ ɔ́ un mɔ mɛ ɖokpó sín alɔví wǒ lɛ́ɛ ɖó nǔ ɖokpó jí,ɖo fínɛ́ ɔ́ un mɔ mɛ ɖokpó sín alɔví wǒ lɛ́ɛ ɖo nǔ ɖokpó jí,35
+rel_048639,ɖo fínɛ́ ɔ́ un mɔ dǎwe ɖé lɛ́ɛ kpó vǐ ɖé lɛ́ɛ kpó bɔ yě wá nǔ xɔ́ gbé ɖo supermarché ɖé mɛ,ɖo fínɛ́ ɔ́ un mɔ dǎwe ɖé lɛ́ɛ kpó vǐ ɖé lɛ́ɛ kpó bɔ yě wá nǔ xɔ́ gbé ɖo supermarché ɖé mɛ,7
+rel_048654,ɖo fínɛ́ ɔ́ un ɖo atínsínsɛ́n tɛnmɛ tɛnmɛ lɛ́ɛ mɔ wɛ lobɔ sisa wɛ bǐ ká nyí bɔ nǎwe ɖokpó ɖo te ɖo agban ɔ́ kpá,ɖo fínɛ́ ɔ́ un ɖo atínsínsɛ́n tɛnmɛ tɛnmɛ lɛ́ɛ mɔ wɛ lobɔ sisa wɛ bǐ ká nyí bɔ nǎwe ɖokpó ɖo te ɖo agban ɔ́ kpá,5
+rel_048661,ɖo fínɛ́ ɔ́ axi e è nɔ ylɔ́ ɖɔ dantɔkpá ɔ́ mɔ un ɖe bɔ axi ɔ́ ɖo tɔkpá tútútú xɔ ɖé lɛ́ɛ lɛ́ byɔ́ tɔ ɔ́ mɛ kpɛɖé,ɖo fínɛ́ ɔ́ axi e è nɔ ylɔ́ ɖɔ dantɔkpá ɔ́ mɔ un ɖe bɔ axi ɔ́ ɖo tɔkpá tútútú xɔ ɖé lɛ́ɛ lɛ́ byɔ́ tɔ ɔ́ mɛ kpɛɖé,15
+rel_048667,ɖo fínɛ́ ɔ́ un mɔ mtn xɔ ɖaxó ɖé bɔ mɛ ɖokpó wá nǔ xɔ gbé,ɖo fínɛ́ ɔ́ un mɔ mtn xɔ ɖaxó ɖé bɔ mɛ ɖokpó wá nǔ xɔ gbé,27
+rel_048668,ɖo fínɛ́ ɔ́ un mɔ basɛ we ɖé lɛ́ɛ afɔkpasatɔ́ lɛ́ɛ bɔ yě ɖo afɔkpa yětɔn lɛ́ɛ súnsún wɛ,ɖo fínɛ́ ɔ́ un mɔ basɛ we ɖé lɛ́ɛ afɔkpasatɔ́ lɛ́ɛ bɔ yě ɖo afɔkpa yětɔn lɛ́ɛ súnsún wɛ,3
+rel_048673,ɖo fínɛ́ ɔ́ un mɔ dɔ̌nkpɛvú lɛ́ɛ jɔwunjɔja lɛ́ɛ bɔ yě ɖo tɔjíhún dɔn wɛ,ɖo fínɛ́ ɔ́ un mɔ dɔ̌nkpɛvú lɛ́ɛ jɔwunjɔja lɛ́ɛ bɔ yě ɖo tɔjíhún dɔn wɛ,5
+rel_048680,ɖo fínɛ́ ɔ́ un mɔ mɛ ɛnɛ ɖé lɛ́ɛ ɖo amǐsaxɔmɛ bɔ dǎwe ɖokpó jɛ kpoli ɖó azinkpo lɛ́ɛ ɖokpó jí bó ɖo ɖɛ xo wɛ,ɖo fínɛ́ ɔ́ un mɔ mɛ ɛnɛ ɖé lɛ́ɛ ɖo amǐsaxɔmɛ bɔ dǎwe ɖokpó jɛ kpoli ɖó azinkpo lɛ́ɛ ɖokpó jí bó ɖo ɖɛ xo wɛ,9
+rel_048685,ɖo fínɛ́ ɔ́ un mɔ ɖo azɔ̌xwé mtn tɔn ɔ́ é nɛ́,ɖo fínɛ́ ɔ́ un mɔ ɖo azɔ̌xwé mtn tɔn ɔ́ énɛ́,28
+rel_048689,ɖo fínɛ́ ɔ́ un ɖo azǐin gěgé mɔ́ wɛ lobɔ è flé ɖokpó bɔ xo tɔn mɛ ɔ́ azǐin vɔvɔ wɛ ɖé mɛ,ɖo fínɛ ɔ́ un ɖo azǐin gěgé mɔ́ wɛ lobɔ è flé ɖokpó bɔ xo tɔn mɛ ɔ́ azin vɔvɔ wɛ ɖé mɛ,10
+rel_048693,ɖo fínɛ́ ɔ́ un ɖo xwé ɖagbe ɖagbe mɔ wɛ síngbó wɛ lobɔ è jlǎ xwé ɔ́ gbe ɖó tawun,ɖo fínɛ́ ɔ́ un ɖo xwé ɖagbe ɖagbe mɔ wɛ síngbó wɛ lobɔ è jlǎ xwé ɔ́ gbe ɖó tawun,23
+rel_048819,ɖo gletoxo mǐtɔn mɛ ɔ́ ní ɖɔ xwe zán wá ɔ́ yě nɔ́ ɖó acɔ́ nú nyɔ̌nu lɛ́ɛ bɔ nǔ e yě nɔ́ dó ɔ́ é nɔ́ jɛ yě káká yě nɔ́ lɛ́ɛ ɖú we bɔ mǐ mɛ bǐ nɔ́ kpa yě,ɖo gletoxo mǐtɔn mɛ ɔ́ ní ɖɔ xwe zán wá ɔ́ yě nɔ́ ɖó acɔ́ nú nyɔ̌nu lɛ́ɛ bɔ nǔ e è nɔ dó ɔ́ é nɔ́ jɛ yě káká yě nɔ́ lɛ́ɛ ɖú we bɔ mǐ mɛ bǐ nɔ́ kpa yě,25
+rel_048873,ɖo nyɔ̌nuzángbe ɔ́ azǎn wíwá agban lɛ́ɛ tɔn sín kɔ́ ɔ́ mɛ wɛ,ɖo nyɔ̌nuzángbe ɔ́ azǎn wíwá agban lɛ́ɛ tɔn sín kɔ́ ɔ́ mɛ wɛ,19
+rel_048966,jí ɔ́ mi ná mɔ nyɔ̌nu we ɖo to ɔ́ jí nyɔ̌nu ɖe ɔ́ é cí ɖi lanmɛzɔ́watɔ́ ɖokpó wɛ é nyí ɖɔhun é kpán nyɔ̌nu xoxónɔ adɔgonɔ ɖokpó,jí ɔ́ mi ná mɔ nyɔ̌nu we ɖo to ɔ́ jí nyɔ̌nu ɖe ɔ́ é cí ɖi lanmɛzɔ́watɔ́ ɖokpó wɛ é nyí ɖɔhun é kpán nyɔ̌nu xoxónɔ adɔgonɔ ɖokpó,27
+rel_049140,ɖo yɛ élɔ mɛ e ɖo nukɔn ce fí din ɔ́ mɛ ɔ́ un wá e ɖe nǔmɛsɛn mǐtɔn lɛ́ɛ sín nǔ wá wɛ yě ɖe ɖo yɛ élɔ mɛ,ɖo yɛ élɔ mɛ e ɖo nukɔn ce fí din é mɛ ɔ́ un wá e ɖe nǔmɛsɛn mǐtɔn lɛ́ɛ sín nǔ wá wɛ yě ɖe ɖo yɛ élɔ mɛ,91
+rel_049813,ɖyɔ̌vǐ énɛ e ɖó xwe gban ɔ́ ɖo ɖiɖɔ ɖɔ émí kpo ɖo alɔ jí,ɖyɔ̌vǐ énɛ e ɖó xwe gban ɔ́ ɖo ɖiɖɔ ɖɔ émí kpo ɖo alɔ jí,3
+rel_049893,ɖě e ba acɔ́ nú mɔ̌to énɛ ɔ́ gbɔn ɔ́ alɔwlíwlí tɔn jɛ́n é ká ná ɖibla nyí mɛ,ɖě e ba acɔ́ nú mɔ̌to énɛ ɔ́ gbɔn ɔ́ alɔwlíwlí tɔn jɛ́n é ká ná ɖibla nyí mɛ,5
+rel_050239,ɖɛ̌mɛnu lɛ́ɛ ɖíe ɖo xó tají ɖé wú kɛnu ɖó wɛ ɖo nɔtɛn yětɔn e,ɖɛ̌mɛnu lɛ́ɛ ɖíe ɖo xó tají ɖé wú kɛnu ɖó wɛ ɖo nɔtɛn yětɔn e,5
+rel_050294,pain ɖatɔ́ ɔ́ é ɖe bakɛ́tipaintɔnɖélɛ́ɛ tɔn bɔ yě ɖo zozo tawun,pain ɖatɔ́ ɔ́ é ɖe bakɛtipaintɔnɖélɛ́ɛtɔn bɔ yě ɖo zozo tawun,88

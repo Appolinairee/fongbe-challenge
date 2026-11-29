@@ -1,103 +1,102 @@
 #!/usr/bin/env python
-"""C11 — sélection MBR (minimum Bayes risk) sur les n-best CTC+KenLM.
+"""C11 v2 — MBR facon WAXAL-2e, avec le vrai decodeur de production.
 
-Pour chaque logits .npy : decode_beams -> top-K hypotheses uniques ->
-selection de la candidate minimisant la somme des distances d'edition
-(niveau syllabe, base+ton — aligne sur TSER) vers toutes les autres.
+- decodeur = scripts/tone_lm.build_decoder (meme LM/alpha/beta que la prod)
+- candidats : decode_beams a plusieurs blank penalties (logit blank += bp)
+- poids : softmax du score combine (acoustique+LM) DANS chaque decode,
+  pool par max-poids -> chaque config de decode pese egalement
+- distance : Levenshtein caractere normalisee (rapidfuzz), texte brut NFC
 
-Usage : .venv/bin/python scripts/mbr_decode.py --logits-dir lm/v4_logits \
-        --out lm/mbr_v4.csv [--alpha 1.2 --beta 3.0 --beam 100 --topk 30]
+Usage: .venv/bin/python scripts/mbr_decode.py --logits lm/v4_logits \
+       --blanks -1,0,1,2 --beam-width 100 --topk 30 --out lm/mbr2_v4.csv
 """
-from __future__ import annotations
-
-import argparse
-import csv
-import json
-import sys
-import time
+import argparse, json, sys, unicodedata
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 from rapidfuzz.distance import Levenshtein
 
 ROOT = Path(__file__).resolve().parent.parent
-LM = ROOT / "lm"
 sys.path.insert(0, str(ROOT / "scripts"))
-sys.path.insert(0, str(ROOT / "data"))
 from tone_lm import build_decoder  # noqa: E402
-from syllabify import syllabify  # noqa: E402
+
+BLANK_IDX = 36  # '[PAD]'
 
 
-def mbr_select(cands: list[str]) -> str:
-    """Candidate minimisant la somme des distances normalisees aux autres."""
-    if len(cands) == 1:
-        return cands[0]
-    keys = [syllabify(c) for c in cands]
-    best_i, best_cost = 0, float("inf")
-    n = len(cands)
-    for i in range(n):
-        cost = 0.0
-        for j in range(n):
-            if i == j:
-                continue
-            d = Levenshtein.distance(keys[i], keys[j])
-            cost += d / max(len(keys[j].split()), 1)
-        if cost < best_cost:
-            best_cost, best_i = cost, i
-    return cands[best_i]
+def char_dist(a, b):
+    if a == b:
+        return 0.0
+    return Levenshtein.distance(a, b) / max(len(a), len(b), 1)
 
 
-def main() -> None:
+def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--logits-dir", required=True)
-    ap.add_argument("--out", required=True)
-    ap.add_argument("--lm-bin", default=str(LM / "corpus_relonly.bin"))
+    ap.add_argument("--logits", default="lm/v4_logits")
+    ap.add_argument("--out", default="lm/mbr2_v4.csv")
+    ap.add_argument("--n", type=int, default=300)
+    ap.add_argument("--beam-width", type=int, default=100)
+    ap.add_argument("--topk", type=int, default=30)
+    ap.add_argument("--blanks", default="-1,0,1,2")
     ap.add_argument("--alpha", type=float, default=1.2)
     ap.add_argument("--beta", type=float, default=3.0)
-    ap.add_argument("--beam", type=int, default=100)
-    ap.add_argument("--topk", type=int, default=30)
-    ap.add_argument("--shard", default="0/1")
+    ap.add_argument("--lm-bin", default="lm/corpus_relonly.bin")
     args = ap.parse_args()
 
-    labels = json.load(open(LM / "labels.json", encoding="utf-8"))
-    unigrams = set((LM / "unigrams.txt").read_text(encoding="utf-8").split())
-    dec = build_decoder(labels, args.lm_bin, unigrams, args.alpha, args.beta)
+    labels = json.loads((ROOT / "lm/labels.json").read_text())
+    unigrams = set((ROOT / "lm/unigrams.txt").read_text().split())
+    blanks = [float(x) for x in args.blanks.split(",")]
+    files = sorted((ROOT / args.logits).glob("*.npy"))[: args.n]
 
-    files = sorted(Path(args.logits_dir).glob("*.npy"))
-    si, sn = (int(x) for x in args.shard.split("/"))
-    files = [f for i, f in enumerate(files) if i % sn == si]
-    print(f"{len(files)} logits (shard {si}/{sn})", flush=True)
-
-    rows = []
-    t0 = time.time()
+    dec = build_decoder(labels, str(ROOT / args.lm_bin), unigrams,
+                        alpha=args.alpha, beta=args.beta)
+    rows, stats = [], {"diff": 0, "cands": []}
     for i, f in enumerate(files):
-        try:
-            lg = np.load(f).astype(np.float32)
-            beams = dec.decode_beams(lg, beam_width=args.beam)
-            seen, cands = set(), []
-            for b in beams:
-                txt = b[0]
-                if txt and txt not in seen:
-                    seen.add(txt)
-                    cands.append(txt)
-                if len(cands) >= args.topk:
-                    break
-            best = mbr_select(cands) if cands else ""
-            greedy = cands[0] if cands else ""
-            rows.append((f.stem, best, greedy, len(cands)))
-        except Exception as e:
-            print("ERR", f.name, e, flush=True)
-            rows.append((f.stem, "", "", 0))
-        if (i + 1) % 50 == 0 or i == len(files) - 1:
-            el = time.time() - t0
-            print(f"{i+1}/{len(files)} · {el/60:.1f} min · "
-                  f"ETA {(len(files)-i-1)/(el/max(i+1,1))*60/60:.1f} h", flush=True)
+        lg = np.load(f).astype(np.float32)
 
-    with open(args.out, "w", encoding="utf-8", newline="") as fo:
-        w = csv.writer(fo)
-        w.writerow(["id", "mbr", "greedy_beam1", "n_cands"])
-        w.writerows(rows)
-    print("->", args.out)
+        # reference beam-1 : decode standard (bp=0)
+        beam1 = dec.decode(lg, beam_width=args.beam_width)
+
+        # pool de candidats : chaque blank penalty -> topk beams, poids = softmax
+        # du score combine DANS ce decode ; on garde le poids max par texte
+        cand_w = {}
+        for bp in blanks:
+            lg2 = lg.copy()
+            lg2[:, BLANK_IDX] += bp
+            beams = dec.decode_beams(lg2, beam_width=args.beam_width)[: args.topk]
+            if not beams:
+                continue
+            scores = np.array([float(b[4]) for b in beams])  # combined score
+            w = np.exp(scores - scores.max())
+            w /= w.sum()
+            for (text, _state, _frames, _ac, _comb), wi in zip(beams, w):
+                t = unicodedata.normalize("NFC", text)
+                if t not in cand_w or wi > cand_w[t]:
+                    cand_w[t] = float(wi)
+
+        items = sorted(cand_w.items(), key=lambda kv: -kv[1])
+        texts = [t for t, _ in items]
+        w = np.array([x for _, x in items])
+        # MBR : argmin_i sum_j w_j * d(i,j)
+        best_i, best_risk = 0, np.inf
+        for ii, ti in enumerate(texts):
+            risk = float(np.dot(w, [char_dist(ti, tj) for tj in texts]))
+            if risk < best_risk - 1e-12:
+                best_risk, best_i = risk, ii
+        mbr = texts[best_i]
+
+        stats["diff"] += int(mbr != beam1)
+        stats["cands"].append(len(items))
+        rows.append({"file": f.stem, "beam1": beam1, "mbr": mbr,
+                     "n_cands": len(items)})
+        if (i + 1) % 20 == 0:
+            print(f"[{i+1}/{len(files)}] cands={np.mean(stats['cands']):.1f} "
+                  f"diff={stats['diff']}", flush=True)
+
+    out = ROOT / args.out
+    pd.DataFrame(rows).to_csv(out, index=False)
+    print(f"ecrit {out} — cands moy {np.mean(stats['cands']):.1f}, "
+          f"mbr!=beam1 sur {stats['diff']}/{len(files)}")
 
 
 if __name__ == "__main__":
