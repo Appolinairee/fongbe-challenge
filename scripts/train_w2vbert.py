@@ -73,6 +73,8 @@ def parse_args():
                    help="Ajoute Train_religious.csv au train (pas de split val : tout en train)")
     p.add_argument("--include-uncertain", action="store_true",
                    help="Ajoute TOUTES les lignes de Train_uncertain.csv au train")
+    p.add_argument("--uncertain-csv", default=None,
+                   help="Chemin alternatif du CSV uncertain (ex. sous-ensemble filtre A1)")
     p.add_argument("--uncertain-weight", type=float, default=1.0,
                    help="Poids d'échantillonnage des lignes uncertain (défaut 1.0)")
     p.add_argument("--mask-time-prob", type=float, default=0.0)
@@ -433,7 +435,7 @@ def main():
             print(f"+ Train_religious: {len(religious):,} utts "
                   f"({religious.duration.sum()/3600:.1f} h)", flush=True)
     if args.include_uncertain:
-        unc_path = data_dir / "Train_uncertain.csv"
+        unc_path = Path(args.uncertain_csv) if args.uncertain_csv else data_dir / "Train_uncertain.csv"
         if unc_path.exists():
             unc = pd.read_csv(unc_path)
             unc["recommended_validation"] = 0
