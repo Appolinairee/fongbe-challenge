@@ -43,8 +43,8 @@ def units_of(text):
 
 
 def pseudo_metrics(ref, hyp):
-    rb, rt = units_of(ref)
-    hb, ht = units_of(hyp)
+    rb, rt = units_of(str(ref) if pd.notna(ref) else "")
+    hb, ht = units_of(str(hyp) if pd.notna(hyp) else "")
     n = max(1, len(rb))
     return {
         "seg_err": Levenshtein.distance(rb, hb) / n,
