@@ -39,7 +39,7 @@ def word_signature(word: str) -> tuple[str, ...]:
 def strip_tone_marks(word: str) -> str:
     """Forme segmentale : lettres seules (NFC pour lisibilite)."""
     return unicodedata.normalize(
-        "NFC", "".join(c for c in word if unicodedata.category(c) != "M")
+        "NFC", "".join(c for c in word if not unicodedata.category(c).startswith("M"))
     )
 
 
